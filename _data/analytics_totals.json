@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -107,19 +107,20 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-28"
   ],
-  "pageviews": 7965,
-  "visits": 3880,
+  "pageviews": 8003,
+  "visits": 3909,
   "countries_count": 85,
   "top_pages": [
     {
       "path": "/",
-      "views": 1140
+      "views": 1155
     },
     {
       "path": "/updates/",
-      "views": 585
+      "views": 588
     },
     {
       "path": "/people/",
@@ -131,11 +132,11 @@
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 271
+      "views": 272
     },
     {
       "path": "/research/",
-      "views": 247
+      "views": 248
     },
     {
       "path": "/people/femi-e-benny/",
@@ -147,7 +148,7 @@
     },
     {
       "path": "/media/",
-      "views": 203
+      "views": 204
     },
     {
       "path": "/people/cintia-oi/",
@@ -159,11 +160,11 @@
     },
     {
       "path": "/people/christopher-wyatt/",
-      "views": 142
+      "views": 143
     },
     {
       "path": "/people/idris-adams/",
-      "views": 135
+      "views": 137
     },
     {
       "path": "/people/benjamin-taylor/",
@@ -183,7 +184,7 @@
     },
     {
       "path": "/big-wasp-survey/",
-      "views": 104
+      "views": 105
     },
     {
       "path": "/people/alessandro-cini/",
@@ -199,7 +200,7 @@
     },
     {
       "path": "/people/daisy-taylor/",
-      "views": 92
+      "views": 93
     },
     {
       "path": "/people/romuald-tcheutchoua/",
@@ -211,15 +212,15 @@
     },
     {
       "path": "/people/emeline-favreau/",
-      "views": 85
+      "views": 86
     },
     {
       "path": "/people/caroline-chandler/",
-      "views": 84
+      "views": 85
     },
     {
       "path": "/people/iona-cunningham-eurich/",
-      "views": 84
+      "views": 85
     },
     {
       "path": "/people/lewis-revely/",
@@ -231,19 +232,19 @@
     },
     {
       "path": "/people/adam-devenish/",
-      "views": 78
+      "views": 79
     },
     {
       "path": "/people/owen-corbett/",
       "views": 76
     },
     {
-      "path": "/website/",
+      "path": "/people/robin-southon/",
       "views": 75
     },
     {
-      "path": "/people/robin-southon/",
-      "views": 74
+      "path": "/website/",
+      "views": 75
     },
     {
       "path": "/where-hornets-are-queens/",
@@ -263,7 +264,7 @@
     },
     {
       "path": "/people/fernando-duarte/",
-      "views": 58
+      "views": 59
     },
     {
       "path": "/people/patrick-kennedy/",
@@ -295,11 +296,11 @@
     },
     {
       "path": "/billy-easeman-parasitoid-wasps/",
-      "views": 38
+      "views": 39
     },
     {
       "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
-      "views": 33
+      "views": 34
     },
     {
       "path": "/autumn-2015-welcome-to-four-new-group-members/",
@@ -327,11 +328,15 @@
     },
     {
       "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
-      "views": 25
+      "views": 26
     },
     {
       "path": "/publications/wider/",
       "views": 25
+    },
+    {
+      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
+      "views": 24
     },
     {
       "path": "/in2science-a-level-student-blog/",
@@ -340,10 +345,6 @@
     {
       "path": "/people/sam-morris/",
       "views": 24
-    },
-    {
-      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
-      "views": 22
     },
     {
       "path": "/what-roles-do-wasps-play-in-nature/",
@@ -618,6 +619,10 @@
       "views": 1
     },
     {
+      "path": "/media",
+      "views": 1
+    },
+    {
       "path": "/people/adam-devenish",
       "views": 1
     },
@@ -657,26 +662,26 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 2848,
-      "visits": 1341,
+      "views": 2870,
+      "visits": 1358,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1070,
-      "visits": 786,
+      "views": 1073,
+      "visits": 788,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1102,
-      "visits": 657,
+      "views": 1106,
+      "visits": 658,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1756,
-      "visits": 516,
+      "views": 1757,
+      "visits": 517,
       "iso": "GB"
     },
     {
@@ -687,14 +692,14 @@
     },
     {
       "name": "Brazil",
-      "views": 291,
-      "visits": 59,
+      "views": 293,
+      "visits": 61,
       "iso": "BR"
     },
     {
       "name": "Canada",
-      "views": 81,
-      "visits": 49,
+      "views": 83,
+      "visits": 51,
       "iso": "CA"
     },
     {
@@ -720,6 +725,12 @@
       "views": 26,
       "visits": 17,
       "iso": "IT"
+    },
+    {
+      "name": "Spain",
+      "views": 16,
+      "visits": 11,
+      "iso": "ES"
     },
     {
       "name": "Bangladesh",
@@ -758,12 +769,6 @@
       "iso": "ZA"
     },
     {
-      "name": "Spain",
-      "views": 14,
-      "visits": 9,
-      "iso": "ES"
-    },
-    {
       "name": "Viet Nam",
       "views": 11,
       "visits": 9,
@@ -788,6 +793,12 @@
       "iso": "TR"
     },
     {
+      "name": "Argentina",
+      "views": 6,
+      "visits": 6,
+      "iso": "AR"
+    },
+    {
       "name": "Philippines",
       "views": 7,
       "visits": 6,
@@ -804,12 +815,6 @@
       "views": 11,
       "visits": 6,
       "iso": "SK"
-    },
-    {
-      "name": "Argentina",
-      "views": 5,
-      "visits": 5,
-      "iso": "AR"
     },
     {
       "name": "Australia",
@@ -878,6 +883,12 @@
       "iso": "TH"
     },
     {
+      "name": "Venezuela",
+      "views": 5,
+      "visits": 4,
+      "iso": "VE"
+    },
+    {
       "name": "Azerbaijan",
       "views": 3,
       "visits": 3,
@@ -930,12 +941,6 @@
       "views": 3,
       "visits": 3,
       "iso": "UZ"
-    },
-    {
-      "name": "Venezuela",
-      "views": 4,
-      "visits": 3,
-      "iso": "VE"
     },
     {
       "name": "Algeria",
@@ -1696,6 +1701,11 @@
       "date": "2026-11-27",
       "views": 43,
       "visits": 36
+    },
+    {
+      "date": "2026-11-28",
+      "views": 38,
+      "visits": 29
     }
   ]
 }
