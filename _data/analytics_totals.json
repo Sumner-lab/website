@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -108,19 +108,20 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
-  "pageviews": 8003,
-  "visits": 3909,
-  "countries_count": 85,
+  "pageviews": 8052,
+  "visits": 3953,
+  "countries_count": 89,
   "top_pages": [
     {
       "path": "/",
-      "views": 1155
+      "views": 1168
     },
     {
       "path": "/updates/",
-      "views": 588
+      "views": 590
     },
     {
       "path": "/people/",
@@ -136,15 +137,15 @@
     },
     {
       "path": "/research/",
-      "views": 248
+      "views": 249
     },
     {
       "path": "/people/femi-e-benny/",
-      "views": 234
+      "views": 235
     },
     {
       "path": "/endless-forms/",
-      "views": 212
+      "views": 213
     },
     {
       "path": "/media/",
@@ -152,7 +153,7 @@
     },
     {
       "path": "/people/cintia-oi/",
-      "views": 169
+      "views": 170
     },
     {
       "path": "/contact/",
@@ -160,11 +161,11 @@
     },
     {
       "path": "/people/christopher-wyatt/",
-      "views": 143
+      "views": 144
     },
     {
       "path": "/people/idris-adams/",
-      "views": 137
+      "views": 138
     },
     {
       "path": "/people/benjamin-taylor/",
@@ -172,7 +173,7 @@
     },
     {
       "path": "/people/alex-cerqueira-de-araujo/",
-      "views": 126
+      "views": 127
     },
     {
       "path": "/publications/",
@@ -188,7 +189,7 @@
     },
     {
       "path": "/people/alessandro-cini/",
-      "views": 103
+      "views": 104
     },
     {
       "path": "/people/sam-duckerin/",
@@ -200,47 +201,47 @@
     },
     {
       "path": "/people/daisy-taylor/",
-      "views": 93
+      "views": 95
     },
     {
       "path": "/people/romuald-tcheutchoua/",
-      "views": 90
+      "views": 91
     },
     {
       "path": "/articles/",
       "views": 89
     },
     {
+      "path": "/people/iona-cunningham-eurich/",
+      "views": 88
+    },
+    {
       "path": "/people/emeline-favreau/",
-      "views": 86
+      "views": 87
     },
     {
       "path": "/people/caroline-chandler/",
-      "views": 85
+      "views": 86
     },
     {
-      "path": "/people/iona-cunningham-eurich/",
-      "views": 85
+      "path": "/people/adam-devenish/",
+      "views": 81
     },
     {
       "path": "/people/lewis-revely/",
-      "views": 80
+      "views": 81
     },
     {
       "path": "/research/evolution/",
       "views": 80
     },
     {
-      "path": "/people/adam-devenish/",
-      "views": 79
-    },
-    {
       "path": "/people/owen-corbett/",
-      "views": 76
+      "views": 77
     },
     {
       "path": "/people/robin-southon/",
-      "views": 75
+      "views": 76
     },
     {
       "path": "/website/",
@@ -248,15 +249,15 @@
     },
     {
       "path": "/where-hornets-are-queens/",
-      "views": 73
+      "views": 74
     },
     {
       "path": "/people/emily-bell/",
-      "views": 70
+      "views": 71
     },
     {
       "path": "/wasplove-game/",
-      "views": 68
+      "views": 69
     },
     {
       "path": "/eco-flow-a-bioinformatics-ecosystem-for-agri-ecology/",
@@ -264,11 +265,11 @@
     },
     {
       "path": "/people/fernando-duarte/",
-      "views": 59
+      "views": 60
     },
     {
       "path": "/people/patrick-kennedy/",
-      "views": 58
+      "views": 59
     },
     {
       "path": "/people/sandra-moreno/",
@@ -276,7 +277,7 @@
     },
     {
       "path": "/research/ecology/",
-      "views": 57
+      "views": 58
     },
     {
       "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
@@ -292,7 +293,7 @@
     },
     {
       "path": "/wasp-day-2023/",
-      "views": 40
+      "views": 41
     },
     {
       "path": "/billy-easeman-parasitoid-wasps/",
@@ -316,27 +317,27 @@
     },
     {
       "path": "/people/ryan-brock/",
-      "views": 29
+      "views": 30
     },
     {
       "path": "/zann-teo-jiexin-population-differentiation-of-ammophila-wasps/",
       "views": 28
     },
     {
+      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
+      "views": 27
+    },
+    {
       "path": "/website/updates/",
       "views": 27
     },
     {
-      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
-      "views": 26
+      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
+      "views": 25
     },
     {
       "path": "/publications/wider/",
       "views": 25
-    },
-    {
-      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
-      "views": 24
     },
     {
       "path": "/in2science-a-level-student-blog/",
@@ -515,6 +516,10 @@
       "views": 7
     },
     {
+      "path": "/insights-from-a-nanopore-sequencing-visit-to-newcastle-university/",
+      "views": 7
+    },
+    {
       "path": "/new-paper-highlighted-in-genome-biology-and-evolution/",
       "views": 7
     },
@@ -535,19 +540,15 @@
       "views": 6
     },
     {
+      "path": "/new-recruits-join-the-lab/",
+      "views": 6
+    },
+    {
       "path": "/seirians-seminar-frenzy/",
       "views": 6
     },
     {
-      "path": "/insights-from-a-nanopore-sequencing-visit-to-newcastle-university/",
-      "views": 5
-    },
-    {
       "path": "/iussi-conference-cairns-2014/",
-      "views": 5
-    },
-    {
-      "path": "/new-recruits-join-the-lab/",
       "views": 5
     },
     {
@@ -662,26 +663,26 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 2870,
-      "visits": 1358,
+      "views": 2886,
+      "visits": 1372,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1073,
-      "visits": 788,
+      "views": 1087,
+      "visits": 802,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1106,
-      "visits": 658,
+      "views": 1112,
+      "visits": 661,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1757,
-      "visits": 517,
+      "views": 1760,
+      "visits": 520,
       "iso": "GB"
     },
     {
@@ -692,8 +693,8 @@
     },
     {
       "name": "Brazil",
-      "views": 293,
-      "visits": 61,
+      "views": 294,
+      "visits": 62,
       "iso": "BR"
     },
     {
@@ -716,8 +717,8 @@
     },
     {
       "name": "Netherlands",
-      "views": 35,
-      "visits": 18,
+      "views": 36,
+      "visits": 19,
       "iso": "NL"
     },
     {
@@ -781,6 +782,12 @@
       "iso": "MX"
     },
     {
+      "name": "Argentina",
+      "views": 7,
+      "visits": 7,
+      "iso": "AR"
+    },
+    {
       "name": "Trinidad and Tobago",
       "views": 7,
       "visits": 7,
@@ -791,12 +798,6 @@
       "views": 17,
       "visits": 7,
       "iso": "TR"
-    },
-    {
-      "name": "Argentina",
-      "views": 6,
-      "visits": 6,
-      "iso": "AR"
     },
     {
       "name": "Philippines",
@@ -841,6 +842,12 @@
       "iso": "PT"
     },
     {
+      "name": "Romania",
+      "views": 5,
+      "visits": 5,
+      "iso": "RO"
+    },
+    {
       "name": "Russian Federation",
       "views": 13,
       "visits": 5,
@@ -869,12 +876,6 @@
       "views": 4,
       "visits": 4,
       "iso": "NG"
-    },
-    {
-      "name": "Romania",
-      "views": 4,
-      "visits": 4,
-      "iso": "RO"
     },
     {
       "name": "Thailand",
@@ -925,6 +926,12 @@
       "iso": "NZ"
     },
     {
+      "name": "Peru",
+      "views": 3,
+      "visits": 3,
+      "iso": "PE"
+    },
+    {
       "name": "Poland",
       "views": 5,
       "visits": 3,
@@ -947,6 +954,12 @@
       "views": 2,
       "visits": 2,
       "iso": "DZ"
+    },
+    {
+      "name": "Bulgaria",
+      "views": 2,
+      "visits": 2,
+      "iso": "BG"
     },
     {
       "name": "Chile",
@@ -985,12 +998,6 @@
       "iso": "KZ"
     },
     {
-      "name": "Peru",
-      "views": 2,
-      "visits": 2,
-      "iso": "PE"
-    },
-    {
       "name": "Syria",
       "views": 2,
       "visits": 2,
@@ -1019,12 +1026,6 @@
       "views": 2,
       "visits": 1,
       "iso": "BA"
-    },
-    {
-      "name": "Bulgaria",
-      "views": 1,
-      "visits": 1,
-      "iso": "BG"
     },
     {
       "name": "Cambodia",
@@ -1063,10 +1064,20 @@
       "iso": "ET"
     },
     {
+      "name": "FR",
+      "views": 1,
+      "visits": 1
+    },
+    {
       "name": "Guatemala",
       "views": 1,
       "visits": 1,
       "iso": "GT"
+    },
+    {
+      "name": "IL",
+      "views": 1,
+      "visits": 1
     },
     {
       "name": "Iceland",
@@ -1117,6 +1128,12 @@
       "iso": "NP"
     },
     {
+      "name": "North Macedonia",
+      "views": 1,
+      "visits": 1,
+      "iso": "MK"
+    },
+    {
       "name": "Oman",
       "views": 2,
       "visits": 1,
@@ -1127,6 +1144,12 @@
       "views": 10,
       "visits": 1,
       "iso": "PA"
+    },
+    {
+      "name": "Republic of Serbia",
+      "views": 1,
+      "visits": 1,
+      "iso": "RS"
     },
     {
       "name": "Slovenia",
@@ -1706,6 +1729,11 @@
       "date": "2026-11-28",
       "views": 38,
       "visits": 29
+    },
+    {
+      "date": "2026-11-29",
+      "views": 49,
+      "visits": 44
     }
   ]
 }
