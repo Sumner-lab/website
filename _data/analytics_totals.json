@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -111,39 +111,40 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
-  "pageviews": 8154,
-  "visits": 4034,
-  "countries_count": 87,
+  "pageviews": 8235,
+  "visits": 4075,
+  "countries_count": 88,
   "top_pages": [
     {
       "path": "/",
-      "views": 1196
+      "views": 1215
     },
     {
       "path": "/updates/",
-      "views": 598
+      "views": 604
     },
     {
       "path": "/people/",
-      "views": 551
+      "views": 558
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 304
+      "views": 306
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 277
+      "views": 281
     },
     {
       "path": "/research/",
-      "views": 250
+      "views": 253
     },
     {
       "path": "/people/femi-e-benny/",
-      "views": 235
+      "views": 236
     },
     {
       "path": "/endless-forms/",
@@ -151,19 +152,19 @@
     },
     {
       "path": "/media/",
-      "views": 206
+      "views": 207
     },
     {
       "path": "/people/cintia-oi/",
-      "views": 172
+      "views": 185
     },
     {
       "path": "/contact/",
-      "views": 157
+      "views": 158
     },
     {
       "path": "/people/christopher-wyatt/",
-      "views": 145
+      "views": 146
     },
     {
       "path": "/people/idris-adams/",
@@ -175,7 +176,7 @@
     },
     {
       "path": "/people/alex-cerqueira-de-araujo/",
-      "views": 129
+      "views": 130
     },
     {
       "path": "/publications/",
@@ -183,14 +184,14 @@
     },
     {
       "path": "/science-communication/",
-      "views": 117
-    },
-    {
-      "path": "/big-wasp-survey/",
-      "views": 105
+      "views": 118
     },
     {
       "path": "/people/alessandro-cini/",
+      "views": 106
+    },
+    {
+      "path": "/big-wasp-survey/",
       "views": 105
     },
     {
@@ -199,7 +200,7 @@
     },
     {
       "path": "/research/genomics/",
-      "views": 97
+      "views": 98
     },
     {
       "path": "/people/daisy-taylor/",
@@ -210,12 +211,12 @@
       "views": 93
     },
     {
-      "path": "/articles/",
-      "views": 90
+      "path": "/people/emeline-favreau/",
+      "views": 92
     },
     {
-      "path": "/people/emeline-favreau/",
-      "views": 89
+      "path": "/articles/",
+      "views": 90
     },
     {
       "path": "/people/iona-cunningham-eurich/",
@@ -235,11 +236,11 @@
     },
     {
       "path": "/research/evolution/",
-      "views": 80
+      "views": 81
     },
     {
       "path": "/people/owen-corbett/",
-      "views": 79
+      "views": 80
     },
     {
       "path": "/people/robin-southon/",
@@ -255,7 +256,7 @@
     },
     {
       "path": "/people/emily-bell/",
-      "views": 71
+      "views": 72
     },
     {
       "path": "/wasplove-game/",
@@ -283,11 +284,11 @@
     },
     {
       "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
-      "views": 55
+      "views": 56
     },
     {
       "path": "/research/mechanisms/",
-      "views": 48
+      "views": 51
     },
     {
       "path": "/soapbox-science/",
@@ -295,23 +296,23 @@
     },
     {
       "path": "/wasp-day-2023/",
-      "views": 41
+      "views": 42
     },
     {
       "path": "/billy-easeman-parasitoid-wasps/",
       "views": 39
     },
     {
-      "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
-      "views": 34
+      "path": "/research-published-fine-e2-80-90scale-spatial-genetic-structure-of-common-and-declining-bumble-bees-across-an-agricultural-landscape/",
+      "views": 36
     },
     {
-      "path": "/research-published-fine-e2-80-90scale-spatial-genetic-structure-of-common-and-declining-bumble-bees-across-an-agricultural-landscape/",
-      "views": 34
+      "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
+      "views": 35
     },
     {
       "path": "/autumn-2015-welcome-to-four-new-group-members/",
-      "views": 32
+      "views": 34
     },
     {
       "path": "/website/people/",
@@ -330,12 +331,12 @@
       "views": 28
     },
     {
-      "path": "/website/updates/",
+      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
       "views": 27
     },
     {
-      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
-      "views": 26
+      "path": "/website/updates/",
+      "views": 27
     },
     {
       "path": "/publications/wider/",
@@ -346,11 +347,11 @@
       "views": 25
     },
     {
-      "path": "/in2science-a-level-student-blog/",
-      "views": 24
+      "path": "/what-roles-do-wasps-play-in-nature/",
+      "views": 25
     },
     {
-      "path": "/what-roles-do-wasps-play-in-nature/",
+      "path": "/in2science-a-level-student-blog/",
       "views": 24
     },
     {
@@ -390,15 +391,15 @@
       "views": 18
     },
     {
+      "path": "/sophie-staples-assessing-the-impact-of-land-use-on-fluctuating-asymmetry-and-body-size-in-the-common-yellow-jacket-wasp-vespula-vulgaris/",
+      "views": 18
+    },
+    {
       "path": "/how-do-identical-genomes-produce-phenotypic-and-behavioural-diversity/",
       "views": 17
     },
     {
       "path": "/lonely-potter/",
-      "views": 17
-    },
-    {
-      "path": "/sophie-staples-assessing-the-impact-of-land-use-on-fluctuating-asymmetry-and-body-size-in-the-common-yellow-jacket-wasp-vespula-vulgaris/",
       "views": 17
     },
     {
@@ -665,32 +666,32 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 2930,
-      "visits": 1410,
+      "views": 2955,
+      "visits": 1426,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1102,
-      "visits": 816,
+      "views": 1109,
+      "visits": 823,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1124,
-      "visits": 667,
+      "views": 1130,
+      "visits": 671,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1767,
-      "visits": 524,
+      "views": 1800,
+      "visits": 531,
       "iso": "GB"
     },
     {
       "name": "Germany",
-      "views": 163,
-      "visits": 97,
+      "views": 166,
+      "visits": 98,
       "iso": "DE"
     },
     {
@@ -701,8 +702,8 @@
     },
     {
       "name": "Canada",
-      "views": 85,
-      "visits": 53,
+      "views": 88,
+      "visits": 56,
       "iso": "CA"
     },
     {
@@ -731,8 +732,8 @@
     },
     {
       "name": "Spain",
-      "views": 17,
-      "visits": 12,
+      "views": 18,
+      "visits": 13,
       "iso": "ES"
     },
     {
@@ -740,6 +741,12 @@
       "views": 11,
       "visits": 11,
       "iso": "BD"
+    },
+    {
+      "name": "South Africa",
+      "views": 13,
+      "visits": 11,
+      "iso": "ZA"
     },
     {
       "name": "Pakistan",
@@ -752,12 +759,6 @@
       "views": 18,
       "visits": 10,
       "iso": "KR"
-    },
-    {
-      "name": "South Africa",
-      "views": 12,
-      "visits": 10,
-      "iso": "ZA"
     },
     {
       "name": "Colombia",
@@ -820,6 +821,12 @@
       "iso": "SK"
     },
     {
+      "name": "Switzerland",
+      "views": 12,
+      "visits": 6,
+      "iso": "CH"
+    },
+    {
       "name": "Australia",
       "views": 8,
       "visits": 5,
@@ -860,12 +867,6 @@
       "views": 10,
       "visits": 5,
       "iso": "SE"
-    },
-    {
-      "name": "Switzerland",
-      "views": 11,
-      "visits": 5,
-      "iso": "CH"
     },
     {
       "name": "Belgium",
@@ -1172,6 +1173,12 @@
       "views": 2,
       "visits": 0,
       "iso": "IR"
+    },
+    {
+      "name": "Jamaica",
+      "views": 1,
+      "visits": 0,
+      "iso": "JM"
     },
     {
       "name": "Qatar",
@@ -1736,6 +1743,11 @@
       "date": "2026-12-01",
       "views": 58,
       "visits": 46
+    },
+    {
+      "date": "2026-12-02",
+      "views": 81,
+      "visits": 41
     }
   ]
 }
