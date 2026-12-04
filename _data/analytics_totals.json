@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -112,23 +112,24 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
-  "pageviews": 8235,
-  "visits": 4075,
-  "countries_count": 88,
+  "pageviews": 8334,
+  "visits": 4157,
+  "countries_count": 89,
   "top_pages": [
     {
       "path": "/",
-      "views": 1215
+      "views": 1235
     },
     {
       "path": "/updates/",
-      "views": 604
+      "views": 608
     },
     {
       "path": "/people/",
-      "views": 558
+      "views": 560
     },
     {
       "path": "/wasp-picnic-survey-2026/",
@@ -136,7 +137,7 @@
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 281
+      "views": 287
     },
     {
       "path": "/research/",
@@ -144,11 +145,11 @@
     },
     {
       "path": "/people/femi-e-benny/",
-      "views": 236
+      "views": 239
     },
     {
       "path": "/endless-forms/",
-      "views": 213
+      "views": 214
     },
     {
       "path": "/media/",
@@ -156,27 +157,27 @@
     },
     {
       "path": "/people/cintia-oi/",
-      "views": 185
+      "views": 187
     },
     {
       "path": "/contact/",
-      "views": 158
+      "views": 159
     },
     {
       "path": "/people/christopher-wyatt/",
-      "views": 146
+      "views": 148
     },
     {
       "path": "/people/idris-adams/",
-      "views": 139
+      "views": 142
     },
     {
       "path": "/people/benjamin-taylor/",
-      "views": 131
+      "views": 133
     },
     {
       "path": "/people/alex-cerqueira-de-araujo/",
-      "views": 130
+      "views": 131
     },
     {
       "path": "/publications/",
@@ -184,11 +185,11 @@
     },
     {
       "path": "/science-communication/",
-      "views": 118
+      "views": 119
     },
     {
       "path": "/people/alessandro-cini/",
-      "views": 106
+      "views": 107
     },
     {
       "path": "/big-wasp-survey/",
@@ -196,55 +197,55 @@
     },
     {
       "path": "/people/sam-duckerin/",
-      "views": 101
-    },
-    {
-      "path": "/research/genomics/",
-      "views": 98
+      "views": 103
     },
     {
       "path": "/people/daisy-taylor/",
+      "views": 99
+    },
+    {
+      "path": "/research/genomics/",
+      "views": 99
+    },
+    {
+      "path": "/people/iona-cunningham-eurich/",
       "views": 96
     },
     {
-      "path": "/people/romuald-tcheutchoua/",
-      "views": 93
+      "path": "/people/emeline-favreau/",
+      "views": 95
     },
     {
-      "path": "/people/emeline-favreau/",
-      "views": 92
+      "path": "/people/romuald-tcheutchoua/",
+      "views": 94
     },
     {
       "path": "/articles/",
       "views": 90
     },
     {
-      "path": "/people/iona-cunningham-eurich/",
+      "path": "/people/caroline-chandler/",
       "views": 89
     },
     {
-      "path": "/people/caroline-chandler/",
-      "views": 87
+      "path": "/people/lewis-revely/",
+      "views": 83
     },
     {
       "path": "/people/adam-devenish/",
-      "views": 81
+      "views": 82
     },
     {
-      "path": "/people/lewis-revely/",
-      "views": 81
+      "path": "/people/owen-corbett/",
+      "views": 82
     },
     {
       "path": "/research/evolution/",
       "views": 81
     },
     {
-      "path": "/people/owen-corbett/",
-      "views": 80
-    },
-    {
       "path": "/people/robin-southon/",
-      "views": 76
+      "views": 77
     },
     {
       "path": "/website/",
@@ -256,7 +257,7 @@
     },
     {
       "path": "/people/emily-bell/",
-      "views": 72
+      "views": 74
     },
     {
       "path": "/wasplove-game/",
@@ -264,10 +265,14 @@
     },
     {
       "path": "/people/fernando-duarte/",
-      "views": 64
+      "views": 66
     },
     {
       "path": "/people/patrick-kennedy/",
+      "views": 62
+    },
+    {
+      "path": "/people/sandra-moreno/",
       "views": 61
     },
     {
@@ -275,27 +280,23 @@
       "views": 60
     },
     {
-      "path": "/people/sandra-moreno/",
-      "views": 59
-    },
-    {
       "path": "/research/ecology/",
       "views": 58
     },
     {
       "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
-      "views": 56
+      "views": 57
     },
     {
       "path": "/research/mechanisms/",
-      "views": 51
-    },
-    {
-      "path": "/soapbox-science/",
-      "views": 42
+      "views": 52
     },
     {
       "path": "/wasp-day-2023/",
+      "views": 43
+    },
+    {
+      "path": "/soapbox-science/",
       "views": 42
     },
     {
@@ -304,35 +305,39 @@
     },
     {
       "path": "/research-published-fine-e2-80-90scale-spatial-genetic-structure-of-common-and-declining-bumble-bees-across-an-agricultural-landscape/",
-      "views": 36
+      "views": 38
     },
     {
       "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
-      "views": 35
+      "views": 36
     },
     {
       "path": "/autumn-2015-welcome-to-four-new-group-members/",
-      "views": 34
+      "views": 35
+    },
+    {
+      "path": "/people/ryan-brock/",
+      "views": 32
     },
     {
       "path": "/website/people/",
       "views": 32
     },
     {
-      "path": "/people/ryan-brock/",
-      "views": 30
+      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
+      "views": 29
     },
     {
-      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
+      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
+      "views": 28
+    },
+    {
+      "path": "/people/sam-morris/",
       "views": 28
     },
     {
       "path": "/zann-teo-jiexin-population-differentiation-of-ammophila-wasps/",
       "views": 28
-    },
-    {
-      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
-      "views": 27
     },
     {
       "path": "/website/updates/",
@@ -341,10 +346,6 @@
     {
       "path": "/publications/wider/",
       "views": 26
-    },
-    {
-      "path": "/people/sam-morris/",
-      "views": 25
     },
     {
       "path": "/what-roles-do-wasps-play-in-nature/",
@@ -439,6 +440,10 @@
       "views": 13
     },
     {
+      "path": "/citizen-science-for-the-win/",
+      "views": 12
+    },
+    {
       "path": "/colony-size-predicts-division-of-labour-in-attine-ants/",
       "views": 12
     },
@@ -451,8 +456,8 @@
       "views": 12
     },
     {
-      "path": "/citizen-science-for-the-win/",
-      "views": 11
+      "path": "/why-fly-half-way-across-the-world-to-trinidad-when-there-are-plenty-of-wasps-drowning-in-my-lemonade-in-peckham/",
+      "views": 12
     },
     {
       "path": "/lucy-weatherley/",
@@ -468,10 +473,6 @@
     },
     {
       "path": "/website/numbers/",
-      "views": 11
-    },
-    {
-      "path": "/why-fly-half-way-across-the-world-to-trinidad-when-there-are-plenty-of-wasps-drowning-in-my-lemonade-in-peckham/",
       "views": 11
     },
     {
@@ -501,6 +502,10 @@
     {
       "path": "/opening-the-life-sciences-building/",
       "views": 9
+    },
+    {
+      "path": "/extensive-local-gene-duplication-and-functional-divergence-among-paralogs-in-atlantic-salmon/",
+      "views": 8
     },
     {
       "path": "/kendra-edwards-global-social-wasp-distributions/",
@@ -537,10 +542,6 @@
     {
       "path": "/website/science-communication/",
       "views": 7
-    },
-    {
-      "path": "/extensive-local-gene-duplication-and-functional-divergence-among-paralogs-in-atlantic-salmon/",
-      "views": 6
     },
     {
       "path": "/impact_managed_bees_can_have_on_wild_bumblebees/",
@@ -666,26 +667,26 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 2955,
-      "visits": 1426,
+      "views": 2972,
+      "visits": 1439,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1109,
-      "visits": 823,
+      "views": 1142,
+      "visits": 855,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1130,
-      "visits": 671,
+      "views": 1137,
+      "visits": 675,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1800,
-      "visits": 531,
+      "views": 1826,
+      "visits": 548,
       "iso": "GB"
     },
     {
@@ -696,14 +697,14 @@
     },
     {
       "name": "Brazil",
-      "views": 296,
-      "visits": 64,
+      "views": 298,
+      "visits": 66,
       "iso": "BR"
     },
     {
       "name": "Canada",
-      "views": 88,
-      "visits": 56,
+      "views": 92,
+      "visits": 60,
       "iso": "CA"
     },
     {
@@ -735,6 +736,12 @@
       "views": 18,
       "visits": 13,
       "iso": "ES"
+    },
+    {
+      "name": "Switzerland",
+      "views": 19,
+      "visits": 13,
+      "iso": "CH"
     },
     {
       "name": "Bangladesh",
@@ -821,12 +828,6 @@
       "iso": "SK"
     },
     {
-      "name": "Switzerland",
-      "views": 12,
-      "visits": 6,
-      "iso": "CH"
-    },
-    {
       "name": "Australia",
       "views": 8,
       "visits": 5,
@@ -881,6 +882,12 @@
       "iso": "BO"
     },
     {
+      "name": "Indonesia",
+      "views": 9,
+      "visits": 4,
+      "iso": "ID"
+    },
+    {
       "name": "Nigeria",
       "views": 4,
       "visits": 4,
@@ -915,12 +922,6 @@
       "views": 7,
       "visits": 3,
       "iso": "FI"
-    },
-    {
-      "name": "Indonesia",
-      "views": 8,
-      "visits": 3,
-      "iso": "ID"
     },
     {
       "name": "Kenya",
@@ -1013,6 +1014,12 @@
       "iso": "MK"
     },
     {
+      "name": "Panama",
+      "views": 11,
+      "visits": 2,
+      "iso": "PA"
+    },
+    {
       "name": "Syria",
       "views": 2,
       "visits": 2,
@@ -1103,6 +1110,12 @@
       "iso": "JO"
     },
     {
+      "name": "Latvia",
+      "views": 1,
+      "visits": 1,
+      "iso": "LV"
+    },
+    {
       "name": "Libya",
       "views": 1,
       "visits": 1,
@@ -1131,12 +1144,6 @@
       "views": 2,
       "visits": 1,
       "iso": "OM"
-    },
-    {
-      "name": "Panama",
-      "views": 10,
-      "visits": 1,
-      "iso": "PA"
     },
     {
       "name": "Republic of Serbia",
@@ -1748,6 +1755,11 @@
       "date": "2026-12-02",
       "views": 81,
       "visits": 41
+    },
+    {
+      "date": "2026-12-03",
+      "views": 99,
+      "visits": 82
     }
   ]
 }
