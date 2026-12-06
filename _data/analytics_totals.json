@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -114,35 +114,36 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
-  "pageviews": 8383,
-  "visits": 4188,
-  "countries_count": 90,
+  "pageviews": 8478,
+  "visits": 4243,
+  "countries_count": 91,
   "top_pages": [
     {
       "path": "/",
-      "views": 1251
+      "views": 1276
     },
     {
       "path": "/updates/",
-      "views": 611
+      "views": 617
     },
     {
       "path": "/people/",
-      "views": 564
+      "views": 574
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 306
+      "views": 308
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 288
+      "views": 291
     },
     {
       "path": "/research/",
-      "views": 253
+      "views": 254
     },
     {
       "path": "/people/femi-e-benny/",
@@ -158,7 +159,7 @@
     },
     {
       "path": "/people/cintia-oi/",
-      "views": 187
+      "views": 188
     },
     {
       "path": "/contact/",
@@ -173,28 +174,28 @@
       "views": 148
     },
     {
-      "path": "/people/benjamin-taylor/",
-      "views": 134
+      "path": "/people/alex-cerqueira-de-araujo/",
+      "views": 137
     },
     {
-      "path": "/people/alex-cerqueira-de-araujo/",
-      "views": 131
+      "path": "/people/benjamin-taylor/",
+      "views": 137
     },
     {
       "path": "/publications/",
-      "views": 122
+      "views": 124
     },
     {
       "path": "/science-communication/",
       "views": 119
     },
     {
-      "path": "/people/alessandro-cini/",
-      "views": 108
+      "path": "/big-wasp-survey/",
+      "views": 110
     },
     {
-      "path": "/big-wasp-survey/",
-      "views": 105
+      "path": "/people/alessandro-cini/",
+      "views": 109
     },
     {
       "path": "/people/sam-duckerin/",
@@ -209,6 +210,14 @@
       "views": 99
     },
     {
+      "path": "/articles/",
+      "views": 97
+    },
+    {
+      "path": "/people/romuald-tcheutchoua/",
+      "views": 97
+    },
+    {
       "path": "/people/iona-cunningham-eurich/",
       "views": 96
     },
@@ -217,28 +226,20 @@
       "views": 95
     },
     {
-      "path": "/people/romuald-tcheutchoua/",
-      "views": 94
-    },
-    {
-      "path": "/articles/",
-      "views": 91
-    },
-    {
       "path": "/people/caroline-chandler/",
       "views": 89
+    },
+    {
+      "path": "/people/adam-devenish/",
+      "views": 83
     },
     {
       "path": "/people/lewis-revely/",
       "views": 83
     },
     {
-      "path": "/people/adam-devenish/",
-      "views": 82
-    },
-    {
       "path": "/people/owen-corbett/",
-      "views": 82
+      "views": 83
     },
     {
       "path": "/research/evolution/",
@@ -262,15 +263,19 @@
     },
     {
       "path": "/wasplove-game/",
-      "views": 72
+      "views": 73
     },
     {
       "path": "/people/fernando-duarte/",
-      "views": 66
+      "views": 68
     },
     {
       "path": "/people/patrick-kennedy/",
       "views": 63
+    },
+    {
+      "path": "/research/ecology/",
+      "views": 62
     },
     {
       "path": "/people/sandra-moreno/",
@@ -281,12 +286,8 @@
       "views": 60
     },
     {
-      "path": "/research/ecology/",
-      "views": 58
-    },
-    {
       "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
-      "views": 57
+      "views": 58
     },
     {
       "path": "/research/mechanisms/",
@@ -317,16 +318,16 @@
       "views": 35
     },
     {
+      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
+      "views": 35
+    },
+    {
       "path": "/people/ryan-brock/",
       "views": 32
     },
     {
       "path": "/website/people/",
       "views": 32
-    },
-    {
-      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
-      "views": 30
     },
     {
       "path": "/zann-teo-jiexin-population-differentiation-of-ammophila-wasps/",
@@ -341,12 +342,12 @@
       "views": 28
     },
     {
-      "path": "/website/updates/",
-      "views": 27
+      "path": "/publications/wider/",
+      "views": 28
     },
     {
-      "path": "/publications/wider/",
-      "views": 26
+      "path": "/website/updates/",
+      "views": 27
     },
     {
       "path": "/what-roles-do-wasps-play-in-nature/",
@@ -361,12 +362,12 @@
       "views": 22
     },
     {
-      "path": "/what-can-swarm-founding-wasps-tell-us-about-the-evolution-of-sociality/",
+      "path": "/dylan-john-evolution-of-nesting-and-prey-use-traits-in-vespid-wasps/",
       "views": 21
     },
     {
-      "path": "/dylan-john-evolution-of-nesting-and-prey-use-traits-in-vespid-wasps/",
-      "views": 20
+      "path": "/what-can-swarm-founding-wasps-tell-us-about-the-evolution-of-sociality/",
+      "views": 21
     },
     {
       "path": "/whats-the-point-of-wasps/",
@@ -397,6 +398,10 @@
       "views": 18
     },
     {
+      "path": "/daniel-altair-saureu-velasco-transcriptomics-of-caste-conflict-in-argentine-ants/",
+      "views": 17
+    },
+    {
       "path": "/how-do-identical-genomes-produce-phenotypic-and-behavioural-diversity/",
       "views": 17
     },
@@ -407,10 +412,6 @@
     {
       "path": "/website/media/",
       "views": 17
-    },
-    {
-      "path": "/daniel-altair-saureu-velasco-transcriptomics-of-caste-conflict-in-argentine-ants/",
-      "views": 16
     },
     {
       "path": "/sampling-european-hornets/",
@@ -493,12 +494,12 @@
       "views": 10
     },
     {
-      "path": "/website/people/iona-cunningham-eurich/",
+      "path": "/extensive-local-gene-duplication-and-functional-divergence-among-paralogs-in-atlantic-salmon/",
       "views": 10
     },
     {
-      "path": "/extensive-local-gene-duplication-and-functional-divergence-among-paralogs-in-atlantic-salmon/",
-      "views": 9
+      "path": "/website/people/iona-cunningham-eurich/",
+      "views": 10
     },
     {
       "path": "/new-paper-published-first-social-wasp-genome-and-more/",
@@ -510,6 +511,10 @@
     },
     {
       "path": "/kendra-edwards-global-social-wasp-distributions/",
+      "views": 8
+    },
+    {
+      "path": "/new-paper-highlighted-in-genome-biology-and-evolution/",
       "views": 8
     },
     {
@@ -526,10 +531,6 @@
     },
     {
       "path": "/insights-from-a-nanopore-sequencing-visit-to-newcastle-university/",
-      "views": 7
-    },
-    {
-      "path": "/new-paper-highlighted-in-genome-biology-and-evolution/",
       "views": 7
     },
     {
@@ -668,49 +669,49 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 2983,
-      "visits": 1448,
+      "views": 3032,
+      "visits": 1479,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1152,
-      "visits": 865,
+      "views": 1162,
+      "visits": 875,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1141,
-      "visits": 677,
+      "views": 1148,
+      "visits": 680,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1834,
-      "visits": 553,
+      "views": 1857,
+      "visits": 559,
       "iso": "GB"
     },
     {
       "name": "Germany",
-      "views": 167,
-      "visits": 99,
+      "views": 168,
+      "visits": 100,
       "iso": "DE"
     },
     {
       "name": "Brazil",
-      "views": 299,
-      "visits": 67,
+      "views": 300,
+      "visits": 68,
       "iso": "BR"
     },
     {
       "name": "Canada",
-      "views": 92,
-      "visits": 60,
+      "views": 93,
+      "visits": 61,
       "iso": "CA"
     },
     {
       "name": "India",
-      "views": 95,
+      "views": 96,
       "visits": 40,
       "iso": "IN"
     },
@@ -775,16 +776,16 @@
       "iso": "KR"
     },
     {
+      "name": "Viet Nam",
+      "views": 12,
+      "visits": 10,
+      "iso": "VN"
+    },
+    {
       "name": "Colombia",
       "views": 16,
       "visits": 9,
       "iso": "CO"
-    },
-    {
-      "name": "Viet Nam",
-      "views": 11,
-      "visits": 9,
-      "iso": "VN"
     },
     {
       "name": "Mexico",
@@ -1085,6 +1086,11 @@
       "views": 1,
       "visits": 1,
       "iso": "ET"
+    },
+    {
+      "name": "FR",
+      "views": 1,
+      "visits": 1
     },
     {
       "name": "Guatemala",
@@ -1772,6 +1778,11 @@
       "date": "2026-12-04",
       "views": 49,
       "visits": 31
+    },
+    {
+      "date": "2026-12-05",
+      "views": 95,
+      "visits": 55
     }
   ]
 }
