@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -115,27 +115,28 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
-  "pageviews": 8478,
-  "visits": 4243,
-  "countries_count": 90,
+  "pageviews": 8528,
+  "visits": 4281,
+  "countries_count": 91,
   "top_pages": [
     {
       "path": "/",
-      "views": 1276
+      "views": 1291
     },
     {
       "path": "/updates/",
-      "views": 617
+      "views": 623
     },
     {
       "path": "/people/",
-      "views": 574
+      "views": 578
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 308
+      "views": 310
     },
     {
       "path": "/people/seirian-sumner/",
@@ -143,7 +144,7 @@
     },
     {
       "path": "/research/",
-      "views": 254
+      "views": 255
     },
     {
       "path": "/people/femi-e-benny/",
@@ -151,11 +152,11 @@
     },
     {
       "path": "/endless-forms/",
-      "views": 214
+      "views": 215
     },
     {
       "path": "/media/",
-      "views": 207
+      "views": 209
     },
     {
       "path": "/people/cintia-oi/",
@@ -171,7 +172,7 @@
     },
     {
       "path": "/people/christopher-wyatt/",
-      "views": 148
+      "views": 149
     },
     {
       "path": "/people/alex-cerqueira-de-araujo/",
@@ -183,7 +184,7 @@
     },
     {
       "path": "/publications/",
-      "views": 124
+      "views": 125
     },
     {
       "path": "/science-communication/",
@@ -191,19 +192,19 @@
     },
     {
       "path": "/big-wasp-survey/",
-      "views": 110
+      "views": 111
     },
     {
       "path": "/people/alessandro-cini/",
-      "views": 109
+      "views": 110
     },
     {
       "path": "/people/sam-duckerin/",
-      "views": 103
+      "views": 104
     },
     {
       "path": "/people/daisy-taylor/",
-      "views": 99
+      "views": 100
     },
     {
       "path": "/research/genomics/",
@@ -211,19 +212,19 @@
     },
     {
       "path": "/articles/",
-      "views": 97
+      "views": 98
     },
     {
       "path": "/people/romuald-tcheutchoua/",
-      "views": 97
+      "views": 98
+    },
+    {
+      "path": "/people/emeline-favreau/",
+      "views": 96
     },
     {
       "path": "/people/iona-cunningham-eurich/",
       "views": 96
-    },
-    {
-      "path": "/people/emeline-favreau/",
-      "views": 95
     },
     {
       "path": "/people/caroline-chandler/",
@@ -247,14 +248,14 @@
     },
     {
       "path": "/people/robin-southon/",
-      "views": 77
-    },
-    {
-      "path": "/website/",
-      "views": 75
+      "views": 78
     },
     {
       "path": "/where-hornets-are-queens/",
+      "views": 76
+    },
+    {
+      "path": "/website/",
       "views": 75
     },
     {
@@ -275,11 +276,11 @@
     },
     {
       "path": "/research/ecology/",
-      "views": 62
+      "views": 63
     },
     {
       "path": "/people/sandra-moreno/",
-      "views": 61
+      "views": 62
     },
     {
       "path": "/eco-flow-a-bioinformatics-ecosystem-for-agri-ecology/",
@@ -287,7 +288,7 @@
     },
     {
       "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
-      "views": 58
+      "views": 59
     },
     {
       "path": "/research/mechanisms/",
@@ -310,15 +311,15 @@
       "views": 38
     },
     {
+      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
+      "views": 36
+    },
+    {
       "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
       "views": 36
     },
     {
       "path": "/autumn-2015-welcome-to-four-new-group-members/",
-      "views": 35
-    },
-    {
-      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
       "views": 35
     },
     {
@@ -331,14 +332,14 @@
     },
     {
       "path": "/zann-teo-jiexin-population-differentiation-of-ammophila-wasps/",
+      "views": 30
+    },
+    {
+      "path": "/people/sam-morris/",
       "views": 29
     },
     {
       "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
-      "views": 28
-    },
-    {
-      "path": "/people/sam-morris/",
       "views": 28
     },
     {
@@ -498,12 +499,12 @@
       "views": 10
     },
     {
-      "path": "/website/people/iona-cunningham-eurich/",
+      "path": "/new-paper-published-first-social-wasp-genome-and-more/",
       "views": 10
     },
     {
-      "path": "/new-paper-published-first-social-wasp-genome-and-more/",
-      "views": 9
+      "path": "/website/people/iona-cunningham-eurich/",
+      "views": 10
     },
     {
       "path": "/opening-the-life-sciences-building/",
@@ -614,6 +615,10 @@
       "views": 2
     },
     {
+      "path": "/citizen-science-for-the-win",
+      "views": 1
+    },
+    {
       "path": "/grants/",
       "views": 1
     },
@@ -669,20 +674,20 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3032,
-      "visits": 1479,
+      "views": 3062,
+      "visits": 1501,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1162,
-      "visits": 875,
+      "views": 1172,
+      "visits": 885,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1148,
-      "visits": 680,
+      "views": 1151,
+      "visits": 681,
       "iso": "SG"
     },
     {
@@ -693,14 +698,14 @@
     },
     {
       "name": "Germany",
-      "views": 168,
+      "views": 169,
       "visits": 100,
       "iso": "DE"
     },
     {
       "name": "Brazil",
-      "views": 300,
-      "visits": 68,
+      "views": 301,
+      "visits": 69,
       "iso": "BR"
     },
     {
@@ -752,6 +757,12 @@
       "iso": "BD"
     },
     {
+      "name": "Pakistan",
+      "views": 23,
+      "visits": 11,
+      "iso": "PK"
+    },
+    {
       "name": "South Africa",
       "views": 13,
       "visits": 11,
@@ -762,12 +773,6 @@
       "views": 36,
       "visits": 10,
       "iso": "JP"
-    },
-    {
-      "name": "Pakistan",
-      "views": 22,
-      "visits": 10,
-      "iso": "PK"
     },
     {
       "name": "Republic of Korea",
@@ -789,8 +794,8 @@
     },
     {
       "name": "Mexico",
-      "views": 8,
-      "visits": 8,
+      "views": 9,
+      "visits": 9,
       "iso": "MX"
     },
     {
@@ -816,6 +821,12 @@
       "views": 7,
       "visits": 6,
       "iso": "PH"
+    },
+    {
+      "name": "Romania",
+      "views": 7,
+      "visits": 6,
+      "iso": "RO"
     },
     {
       "name": "Saudi Arabia",
@@ -852,12 +863,6 @@
       "views": 5,
       "visits": 5,
       "iso": "PT"
-    },
-    {
-      "name": "Romania",
-      "views": 5,
-      "visits": 5,
-      "iso": "RO"
     },
     {
       "name": "Russian Federation",
@@ -1146,6 +1151,12 @@
       "views": 2,
       "visits": 1,
       "iso": "OM"
+    },
+    {
+      "name": "Palestine",
+      "views": 1,
+      "visits": 1,
+      "iso": "PS"
     },
     {
       "name": "Republic of Serbia",
@@ -1778,6 +1789,11 @@
       "date": "2026-12-05",
       "views": 95,
       "visits": 55
+    },
+    {
+      "date": "2026-12-06",
+      "views": 50,
+      "visits": 38
     }
   ]
 }
