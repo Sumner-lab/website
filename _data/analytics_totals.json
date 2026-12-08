@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -116,35 +116,36 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
-  "pageviews": 8528,
-  "visits": 4281,
+  "pageviews": 8571,
+  "visits": 4309,
   "countries_count": 91,
   "top_pages": [
     {
       "path": "/",
-      "views": 1291
+      "views": 1301
     },
     {
       "path": "/updates/",
-      "views": 623
+      "views": 631
     },
     {
       "path": "/people/",
-      "views": 578
+      "views": 582
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 310
+      "views": 312
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 291
+      "views": 293
     },
     {
       "path": "/research/",
-      "views": 255
+      "views": 256
     },
     {
       "path": "/people/femi-e-benny/",
@@ -152,7 +153,7 @@
     },
     {
       "path": "/endless-forms/",
-      "views": 215
+      "views": 218
     },
     {
       "path": "/media/",
@@ -160,11 +161,11 @@
     },
     {
       "path": "/people/cintia-oi/",
-      "views": 188
+      "views": 189
     },
     {
       "path": "/contact/",
-      "views": 159
+      "views": 160
     },
     {
       "path": "/people/idris-adams/",
@@ -204,7 +205,11 @@
     },
     {
       "path": "/people/daisy-taylor/",
-      "views": 100
+      "views": 102
+    },
+    {
+      "path": "/people/romuald-tcheutchoua/",
+      "views": 99
     },
     {
       "path": "/research/genomics/",
@@ -212,10 +217,6 @@
     },
     {
       "path": "/articles/",
-      "views": 98
-    },
-    {
-      "path": "/people/romuald-tcheutchoua/",
       "views": 98
     },
     {
@@ -228,14 +229,14 @@
     },
     {
       "path": "/people/caroline-chandler/",
-      "views": 89
-    },
-    {
-      "path": "/people/adam-devenish/",
-      "views": 83
+      "views": 92
     },
     {
       "path": "/people/lewis-revely/",
+      "views": 84
+    },
+    {
+      "path": "/people/adam-devenish/",
       "views": 83
     },
     {
@@ -248,11 +249,11 @@
     },
     {
       "path": "/people/robin-southon/",
-      "views": 78
+      "views": 79
     },
     {
       "path": "/where-hornets-are-queens/",
-      "views": 76
+      "views": 77
     },
     {
       "path": "/website/",
@@ -264,7 +265,7 @@
     },
     {
       "path": "/wasplove-game/",
-      "views": 73
+      "views": 74
     },
     {
       "path": "/people/fernando-duarte/",
@@ -272,7 +273,7 @@
     },
     {
       "path": "/people/patrick-kennedy/",
-      "views": 63
+      "views": 64
     },
     {
       "path": "/research/ecology/",
@@ -674,32 +675,32 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3062,
-      "visits": 1501,
+      "views": 3085,
+      "visits": 1518,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1172,
-      "visits": 885,
+      "views": 1178,
+      "visits": 891,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1151,
-      "visits": 681,
+      "views": 1155,
+      "visits": 682,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1857,
+      "views": 1861,
       "visits": 559,
       "iso": "GB"
     },
     {
       "name": "Germany",
-      "views": 169,
-      "visits": 100,
+      "views": 171,
+      "visits": 102,
       "iso": "DE"
     },
     {
@@ -739,6 +740,12 @@
       "iso": "IT"
     },
     {
+      "name": "Bangladesh",
+      "views": 13,
+      "visits": 13,
+      "iso": "BD"
+    },
+    {
       "name": "Spain",
       "views": 18,
       "visits": 13,
@@ -746,15 +753,9 @@
     },
     {
       "name": "Switzerland",
-      "views": 19,
+      "views": 21,
       "visits": 13,
       "iso": "CH"
-    },
-    {
-      "name": "Bangladesh",
-      "views": 12,
-      "visits": 12,
-      "iso": "BD"
     },
     {
       "name": "Pakistan",
@@ -823,6 +824,12 @@
       "iso": "PH"
     },
     {
+      "name": "Portugal",
+      "views": 6,
+      "visits": 6,
+      "iso": "PT"
+    },
+    {
       "name": "Romania",
       "views": 7,
       "visits": 6,
@@ -857,12 +864,6 @@
       "views": 7,
       "visits": 5,
       "iso": "MY"
-    },
-    {
-      "name": "Portugal",
-      "views": 5,
-      "visits": 5,
-      "iso": "PT"
     },
     {
       "name": "Russian Federation",
@@ -1794,6 +1795,11 @@
       "date": "2026-12-06",
       "views": 50,
       "visits": 38
+    },
+    {
+      "date": "2026-12-07",
+      "views": 43,
+      "visits": 28
     }
   ]
 }
