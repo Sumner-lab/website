@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -118,43 +118,44 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
-  "pageviews": 8623,
-  "visits": 4344,
-  "countries_count": 91,
+  "pageviews": 8683,
+  "visits": 4385,
+  "countries_count": 93,
   "top_pages": [
     {
       "path": "/",
-      "views": 1317
+      "views": 1330
     },
     {
       "path": "/updates/",
-      "views": 636
+      "views": 640
     },
     {
       "path": "/people/",
-      "views": 583
+      "views": 592
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 312
+      "views": 313
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 293
+      "views": 295
     },
     {
       "path": "/research/",
-      "views": 257
+      "views": 258
     },
     {
       "path": "/people/femi-e-benny/",
-      "views": 244
+      "views": 248
     },
     {
       "path": "/endless-forms/",
-      "views": 218
+      "views": 219
     },
     {
       "path": "/media/",
@@ -166,11 +167,11 @@
     },
     {
       "path": "/contact/",
-      "views": 160
+      "views": 163
     },
     {
       "path": "/people/idris-adams/",
-      "views": 151
+      "views": 154
     },
     {
       "path": "/people/christopher-wyatt/",
@@ -186,19 +187,19 @@
     },
     {
       "path": "/publications/",
-      "views": 125
+      "views": 128
     },
     {
       "path": "/science-communication/",
-      "views": 119
+      "views": 120
     },
     {
       "path": "/big-wasp-survey/",
-      "views": 111
+      "views": 112
     },
     {
       "path": "/people/alessandro-cini/",
-      "views": 110
+      "views": 111
     },
     {
       "path": "/people/sam-duckerin/",
@@ -221,11 +222,11 @@
       "views": 98
     },
     {
-      "path": "/people/emeline-favreau/",
-      "views": 96
+      "path": "/people/iona-cunningham-eurich/",
+      "views": 97
     },
     {
-      "path": "/people/iona-cunningham-eurich/",
+      "path": "/people/emeline-favreau/",
       "views": 96
     },
     {
@@ -242,7 +243,7 @@
     },
     {
       "path": "/people/owen-corbett/",
-      "views": 83
+      "views": 84
     },
     {
       "path": "/research/evolution/",
@@ -257,11 +258,11 @@
       "views": 79
     },
     {
-      "path": "/wasplove-game/",
-      "views": 77
+      "path": "/where-hornets-are-queens/",
+      "views": 78
     },
     {
-      "path": "/where-hornets-are-queens/",
+      "path": "/wasplove-game/",
       "views": 77
     },
     {
@@ -270,11 +271,11 @@
     },
     {
       "path": "/people/fernando-duarte/",
-      "views": 68
+      "views": 69
     },
     {
       "path": "/people/patrick-kennedy/",
-      "views": 64
+      "views": 65
     },
     {
       "path": "/research/ecology/",
@@ -306,7 +307,7 @@
     },
     {
       "path": "/billy-easeman-parasitoid-wasps/",
-      "views": 39
+      "views": 40
     },
     {
       "path": "/research-published-fine-e2-80-90scale-spatial-genetic-structure-of-common-and-declining-bumble-bees-across-an-agricultural-landscape/",
@@ -365,6 +366,10 @@
       "views": 23
     },
     {
+      "path": "/lonely-potter/",
+      "views": 22
+    },
+    {
       "path": "/whats-the-point-of-wasps/",
       "views": 22
     },
@@ -406,10 +411,6 @@
     },
     {
       "path": "/how-do-identical-genomes-produce-phenotypic-and-behavioural-diversity/",
-      "views": 17
-    },
-    {
-      "path": "/lonely-potter/",
       "views": 17
     },
     {
@@ -465,6 +466,14 @@
       "views": 12
     },
     {
+      "path": "/david-blahout-pollination-syndromes-and-wasps-as-pollinators/",
+      "views": 11
+    },
+    {
+      "path": "/extensive-local-gene-duplication-and-functional-divergence-among-paralogs-in-atlantic-salmon/",
+      "views": 11
+    },
+    {
       "path": "/lucy-weatherley/",
       "views": 11
     },
@@ -494,14 +503,6 @@
     },
     {
       "path": "/cshl-conference-on-the-biology-genomics-of-social-insects-friends-by-cintia/",
-      "views": 10
-    },
-    {
-      "path": "/david-blahout-pollination-syndromes-and-wasps-as-pollinators/",
-      "views": 10
-    },
-    {
-      "path": "/extensive-local-gene-duplication-and-functional-divergence-among-paralogs-in-atlantic-salmon/",
       "views": 10
     },
     {
@@ -676,32 +677,32 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3111,
-      "visits": 1534,
+      "views": 3135,
+      "visits": 1554,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1185,
-      "visits": 897,
+      "views": 1192,
+      "visits": 904,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1161,
-      "visits": 687,
+      "views": 1167,
+      "visits": 691,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1871,
-      "visits": 564,
+      "views": 1887,
+      "visits": 568,
       "iso": "GB"
     },
     {
       "name": "Germany",
-      "views": 171,
-      "visits": 102,
+      "views": 173,
+      "visits": 103,
       "iso": "DE"
     },
     {
@@ -753,16 +754,16 @@
       "iso": "BD"
     },
     {
+      "name": "Japan",
+      "views": 39,
+      "visits": 13,
+      "iso": "JP"
+    },
+    {
       "name": "Spain",
       "views": 18,
       "visits": 13,
       "iso": "ES"
-    },
-    {
-      "name": "Japan",
-      "views": 37,
-      "visits": 11,
-      "iso": "JP"
     },
     {
       "name": "Pakistan",
@@ -813,16 +814,16 @@
       "iso": "AR"
     },
     {
+      "name": "Philippines",
+      "views": 8,
+      "visits": 7,
+      "iso": "PH"
+    },
+    {
       "name": "Turkey",
       "views": 17,
       "visits": 7,
       "iso": "TR"
-    },
-    {
-      "name": "Philippines",
-      "views": 7,
-      "visits": 6,
-      "iso": "PH"
     },
     {
       "name": "Portugal",
@@ -1095,6 +1096,11 @@
       "iso": "ET"
     },
     {
+      "name": "FR",
+      "views": 1,
+      "visits": 1
+    },
+    {
       "name": "Guatemala",
       "views": 1,
       "visits": 1,
@@ -1129,6 +1135,12 @@
       "views": 1,
       "visits": 1,
       "iso": "LY"
+    },
+    {
+      "name": "Lithuania",
+      "views": 1,
+      "visits": 1,
+      "iso": "LT"
     },
     {
       "name": "Luxembourg",
@@ -1806,6 +1818,11 @@
       "date": "2026-12-08",
       "views": 52,
       "visits": 35
+    },
+    {
+      "date": "2026-12-09",
+      "views": 60,
+      "visits": 41
     }
   ]
 }
