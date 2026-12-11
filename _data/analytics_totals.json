@@ -124,7 +124,7 @@
   ],
   "pageviews": 8705,
   "visits": 4401,
-  "countries_count": 93,
+  "countries_count": 92,
   "top_pages": [
     {
       "path": "/",
@@ -999,11 +999,6 @@
       "views": 2,
       "visits": 2,
       "iso": "GR"
-    },
-    {
-      "name": "HK",
-      "views": 2,
-      "visits": 2
     },
     {
       "name": "Hungary",
