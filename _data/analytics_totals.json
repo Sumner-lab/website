@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -120,23 +120,24 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
-  "pageviews": 8705,
-  "visits": 4401,
-  "countries_count": 92,
+  "pageviews": 8754,
+  "visits": 4433,
+  "countries_count": 95,
   "top_pages": [
     {
       "path": "/",
-      "views": 1340
+      "views": 1355
     },
     {
       "path": "/updates/",
-      "views": 644
+      "views": 647
     },
     {
       "path": "/people/",
-      "views": 593
+      "views": 599
     },
     {
       "path": "/wasp-picnic-survey-2026/",
@@ -144,11 +145,11 @@
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 296
+      "views": 298
     },
     {
       "path": "/research/",
-      "views": 258
+      "views": 260
     },
     {
       "path": "/people/femi-e-benny/",
@@ -160,7 +161,7 @@
     },
     {
       "path": "/media/",
-      "views": 210
+      "views": 212
     },
     {
       "path": "/people/cintia-oi/",
@@ -168,11 +169,11 @@
     },
     {
       "path": "/contact/",
-      "views": 163
+      "views": 164
     },
     {
       "path": "/people/idris-adams/",
-      "views": 154
+      "views": 155
     },
     {
       "path": "/people/christopher-wyatt/",
@@ -184,31 +185,31 @@
     },
     {
       "path": "/people/benjamin-taylor/",
-      "views": 137
+      "views": 138
     },
     {
       "path": "/publications/",
-      "views": 128
+      "views": 129
     },
     {
       "path": "/science-communication/",
-      "views": 120
+      "views": 121
+    },
+    {
+      "path": "/people/alessandro-cini/",
+      "views": 113
     },
     {
       "path": "/big-wasp-survey/",
       "views": 112
     },
     {
-      "path": "/people/alessandro-cini/",
-      "views": 111
+      "path": "/people/daisy-taylor/",
+      "views": 105
     },
     {
       "path": "/people/sam-duckerin/",
       "views": 104
-    },
-    {
-      "path": "/people/daisy-taylor/",
-      "views": 103
     },
     {
       "path": "/people/romuald-tcheutchoua/",
@@ -216,43 +217,43 @@
     },
     {
       "path": "/research/genomics/",
-      "views": 99
+      "views": 100
     },
     {
       "path": "/articles/",
       "views": 98
     },
     {
-      "path": "/people/iona-cunningham-eurich/",
+      "path": "/people/emeline-favreau/",
       "views": 97
     },
     {
-      "path": "/people/emeline-favreau/",
-      "views": 96
+      "path": "/people/iona-cunningham-eurich/",
+      "views": 97
     },
     {
       "path": "/people/caroline-chandler/",
       "views": 92
     },
     {
-      "path": "/people/adam-devenish/",
-      "views": 85
+      "path": "/people/lewis-revely/",
+      "views": 87
     },
     {
-      "path": "/people/lewis-revely/",
-      "views": 84
+      "path": "/people/adam-devenish/",
+      "views": 86
     },
     {
       "path": "/people/owen-corbett/",
       "views": 84
     },
     {
-      "path": "/research/evolution/",
+      "path": "/people/robin-southon/",
       "views": 81
     },
     {
-      "path": "/people/robin-southon/",
-      "views": 80
+      "path": "/research/evolution/",
+      "views": 81
     },
     {
       "path": "/people/emily-bell/",
@@ -296,7 +297,7 @@
     },
     {
       "path": "/research/mechanisms/",
-      "views": 52
+      "views": 53
     },
     {
       "path": "/soapbox-science/",
@@ -328,7 +329,7 @@
     },
     {
       "path": "/people/ryan-brock/",
-      "views": 32
+      "views": 33
     },
     {
       "path": "/website/people/",
@@ -419,6 +420,10 @@
       "views": 17
     },
     {
+      "path": "/from-brussels-sprouts-to-brachiosaurs-our-science-communication-isnt-always-about-wasps/",
+      "views": 14
+    },
+    {
       "path": "/losses-in-behavioural-plasticity-and-the-evolution-of-altruism/",
       "views": 14
     },
@@ -440,10 +445,6 @@
     },
     {
       "path": "/colony-size-predicts-division-of-labour-in-attine-ants/",
-      "views": 13
-    },
-    {
-      "path": "/from-brussels-sprouts-to-brachiosaurs-our-science-communication-isnt-always-about-wasps/",
       "views": 13
     },
     {
@@ -678,26 +679,26 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3139,
-      "visits": 1558,
+      "views": 3152,
+      "visits": 1571,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1198,
-      "visits": 910,
+      "views": 1202,
+      "visits": 914,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1170,
-      "visits": 691,
+      "views": 1176,
+      "visits": 695,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1889,
-      "visits": 568,
+      "views": 1905,
+      "visits": 571,
       "iso": "GB"
     },
     {
@@ -720,8 +721,8 @@
     },
     {
       "name": "India",
-      "views": 98,
-      "visits": 42,
+      "views": 101,
+      "visits": 44,
       "iso": "IN"
     },
     {
@@ -803,6 +804,12 @@
       "iso": "MX"
     },
     {
+      "name": "Philippines",
+      "views": 9,
+      "visits": 8,
+      "iso": "PH"
+    },
+    {
       "name": "Trinidad and Tobago",
       "views": 8,
       "visits": 8,
@@ -815,22 +822,16 @@
       "iso": "AR"
     },
     {
-      "name": "Philippines",
-      "views": 8,
+      "name": "Portugal",
+      "views": 7,
       "visits": 7,
-      "iso": "PH"
+      "iso": "PT"
     },
     {
       "name": "Turkey",
       "views": 17,
       "visits": 7,
       "iso": "TR"
-    },
-    {
-      "name": "Portugal",
-      "views": 6,
-      "visits": 6,
-      "iso": "PT"
     },
     {
       "name": "Romania",
@@ -899,6 +900,12 @@
       "iso": "BO"
     },
     {
+      "name": "Denmark",
+      "views": 5,
+      "visits": 4,
+      "iso": "DK"
+    },
+    {
       "name": "Indonesia",
       "views": 9,
       "visits": 4,
@@ -927,12 +934,6 @@
       "views": 3,
       "visits": 3,
       "iso": "AZ"
-    },
-    {
-      "name": "Denmark",
-      "views": 3,
-      "visits": 3,
-      "iso": "DK"
     },
     {
       "name": "Finland",
@@ -1097,10 +1098,20 @@
       "iso": "ET"
     },
     {
+      "name": "FR",
+      "views": 1,
+      "visits": 1
+    },
+    {
       "name": "Guatemala",
       "views": 1,
       "visits": 1,
       "iso": "GT"
+    },
+    {
+      "name": "HK",
+      "views": 1,
+      "visits": 1
     },
     {
       "name": "Iceland",
@@ -1185,6 +1196,11 @@
       "views": 1,
       "visits": 1,
       "iso": "SI"
+    },
+    {
+      "name": "TW",
+      "views": 1,
+      "visits": 1
     },
     {
       "name": "Uruguay",
@@ -1824,6 +1840,11 @@
       "date": "2026-12-10",
       "views": 22,
       "visits": 16
+    },
+    {
+      "date": "2026-12-11",
+      "views": 49,
+      "visits": 32
     }
   ]
 }
