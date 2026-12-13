@@ -1,23 +1,23 @@
 {
   "connected": true,
-  "updated": "2026-12-12T22:22:48Z",
+  "updated": "2026-12-13T07:35:34Z",
   "since": "2026-08-14",
   "last7days": {
-    "views": 371,
-    "visits": 245
+    "views": 307,
+    "visits": 216
   },
   "countries_7d": 25,
   "top_countries_7d": [
     {
       "name": "China",
-      "views": 169,
-      "visits": 123,
+      "views": 129,
+      "visits": 101,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 50,
-      "visits": 49,
+      "views": 46,
+      "visits": 45,
       "iso": "US"
     },
     {
@@ -28,32 +28,27 @@
     },
     {
       "name": "United Kingdom",
-      "views": 71,
-      "visits": 18,
+      "views": 50,
+      "visits": 13,
       "iso": "GB"
     },
     {
       "name": "Germany",
-      "views": 6,
-      "visits": 4,
+      "views": 7,
+      "visits": 5,
       "iso": "DE"
     },
     {
+      "name": "Japan",
+      "views": 5,
+      "visits": 5,
+      "iso": "JP"
+    },
+    {
       "name": "India",
-      "views": 6,
+      "views": 5,
       "visits": 4,
       "iso": "IN"
-    },
-    {
-      "name": "Brazil",
-      "views": 4,
-      "visits": 3,
-      "iso": "BR"
-    },
-    {
-      "name": "FR",
-      "views": 3,
-      "visits": 3
     },
     {
       "name": "HK",
@@ -61,10 +56,21 @@
       "visits": 3
     },
     {
-      "name": "Japan",
+      "name": "Bangladesh",
+      "views": 2,
+      "visits": 2,
+      "iso": "BD"
+    },
+    {
+      "name": "Brazil",
       "views": 3,
-      "visits": 3,
-      "iso": "JP"
+      "visits": 2,
+      "iso": "BR"
+    },
+    {
+      "name": "FR",
+      "views": 2,
+      "visits": 2
     },
     {
       "name": "Philippines",
@@ -79,22 +85,16 @@
       "iso": "PT"
     },
     {
-      "name": "Bangladesh",
-      "views": 1,
-      "visits": 1,
-      "iso": "BD"
-    },
-    {
-      "name": "Canada",
-      "views": 1,
-      "visits": 1,
-      "iso": "CA"
-    },
-    {
       "name": "Denmark",
       "views": 2,
       "visits": 1,
       "iso": "DK"
+    },
+    {
+      "name": "Egypt",
+      "views": 1,
+      "visits": 1,
+      "iso": "EG"
     },
     {
       "name": "Lithuania",
@@ -107,6 +107,12 @@
       "views": 1,
       "visits": 1,
       "iso": "MX"
+    },
+    {
+      "name": "Nepal",
+      "views": 1,
+      "visits": 1,
+      "iso": "NP"
     },
     {
       "name": "Pakistan",
@@ -148,12 +154,6 @@
       "views": 1,
       "visits": 1,
       "iso": "TH"
-    },
-    {
-      "name": "Viet Nam",
-      "views": 1,
-      "visits": 1,
-      "iso": "VN"
     }
   ]
 }

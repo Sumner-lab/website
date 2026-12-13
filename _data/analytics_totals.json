@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -121,23 +121,24 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
-  "pageviews": 8754,
-  "visits": 4433,
+  "pageviews": 8785,
+  "visits": 4459,
   "countries_count": 92,
   "top_pages": [
     {
       "path": "/",
-      "views": 1355
+      "views": 1367
     },
     {
       "path": "/updates/",
-      "views": 647
+      "views": 650
     },
     {
       "path": "/people/",
-      "views": 599
+      "views": 600
     },
     {
       "path": "/wasp-picnic-survey-2026/",
@@ -153,7 +154,7 @@
     },
     {
       "path": "/people/femi-e-benny/",
-      "views": 250
+      "views": 251
     },
     {
       "path": "/endless-forms/",
@@ -177,7 +178,7 @@
     },
     {
       "path": "/people/christopher-wyatt/",
-      "views": 149
+      "views": 150
     },
     {
       "path": "/people/alex-cerqueira-de-araujo/",
@@ -185,7 +186,7 @@
     },
     {
       "path": "/people/benjamin-taylor/",
-      "views": 138
+      "views": 139
     },
     {
       "path": "/publications/",
@@ -209,7 +210,7 @@
     },
     {
       "path": "/people/sam-duckerin/",
-      "views": 104
+      "views": 105
     },
     {
       "path": "/people/romuald-tcheutchoua/",
@@ -257,6 +258,10 @@
     },
     {
       "path": "/people/emily-bell/",
+      "views": 80
+    },
+    {
+      "path": "/wasplove-game/",
       "views": 79
     },
     {
@@ -264,20 +269,16 @@
       "views": 78
     },
     {
-      "path": "/wasplove-game/",
-      "views": 77
-    },
-    {
       "path": "/website/",
       "views": 75
     },
     {
       "path": "/people/fernando-duarte/",
-      "views": 69
+      "views": 70
     },
     {
       "path": "/people/patrick-kennedy/",
-      "views": 66
+      "views": 68
     },
     {
       "path": "/research/ecology/",
@@ -344,11 +345,11 @@
       "views": 29
     },
     {
-      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
-      "views": 28
+      "path": "/publications/wider/",
+      "views": 29
     },
     {
-      "path": "/publications/wider/",
+      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
       "views": 28
     },
     {
@@ -356,12 +357,12 @@
       "views": 27
     },
     {
-      "path": "/what-roles-do-wasps-play-in-nature/",
+      "path": "/in2science-a-level-student-blog/",
       "views": 25
     },
     {
-      "path": "/in2science-a-level-student-blog/",
-      "views": 24
+      "path": "/what-roles-do-wasps-play-in-nature/",
+      "views": 25
     },
     {
       "path": "/wasp-collecting-in-the-amazon-brazil-january-2023/",
@@ -388,6 +389,10 @@
       "views": 20
     },
     {
+      "path": "/daniel-altair-saureu-velasco-transcriptomics-of-caste-conflict-in-argentine-ants/",
+      "views": 19
+    },
+    {
       "path": "/jeferson-pedrosa-dos-santos-on-his-six-month-project-with-the-sumner-lab/",
       "views": 19
     },
@@ -398,10 +403,6 @@
     {
       "path": "/tiffene-larose-trait-analysis-motion-tracking-and-spatial-use-in-polistes-wasps/",
       "views": 19
-    },
-    {
-      "path": "/daniel-altair-saureu-velasco-transcriptomics-of-caste-conflict-in-argentine-ants/",
-      "views": 18
     },
     {
       "path": "/numbers/",
@@ -420,11 +421,11 @@
       "views": 17
     },
     {
-      "path": "/from-brussels-sprouts-to-brachiosaurs-our-science-communication-isnt-always-about-wasps/",
-      "views": 14
+      "path": "/losses-in-behavioural-plasticity-and-the-evolution-of-altruism/",
+      "views": 15
     },
     {
-      "path": "/losses-in-behavioural-plasticity-and-the-evolution-of-altruism/",
+      "path": "/from-brussels-sprouts-to-brachiosaurs-our-science-communication-isnt-always-about-wasps/",
       "views": 14
     },
     {
@@ -456,15 +457,15 @@
       "views": 13
     },
     {
+      "path": "/why-fly-half-way-across-the-world-to-trinidad-when-there-are-plenty-of-wasps-drowning-in-my-lemonade-in-peckham/",
+      "views": 13
+    },
+    {
       "path": "/citizen-science-for-the-win/",
       "views": 12
     },
     {
       "path": "/sreya-magar-evolution-of-prey-selection-and-life-history-traits-in-sphecidae-wasps/",
-      "views": 12
-    },
-    {
-      "path": "/why-fly-half-way-across-the-world-to-trinidad-when-there-are-plenty-of-wasps-drowning-in-my-lemonade-in-peckham/",
       "views": 12
     },
     {
@@ -679,32 +680,32 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3152,
-      "visits": 1571,
+      "views": 3161,
+      "visits": 1580,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1202,
-      "visits": 914,
+      "views": 1208,
+      "visits": 920,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1176,
-      "visits": 695,
+      "views": 1183,
+      "visits": 698,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1905,
-      "visits": 571,
+      "views": 1907,
+      "visits": 572,
       "iso": "GB"
     },
     {
       "name": "Germany",
-      "views": 173,
-      "visits": 103,
+      "views": 175,
+      "visits": 105,
       "iso": "DE"
     },
     {
@@ -744,22 +745,22 @@
       "iso": "IT"
     },
     {
+      "name": "Japan",
+      "views": 41,
+      "visits": 15,
+      "iso": "JP"
+    },
+    {
+      "name": "Bangladesh",
+      "views": 14,
+      "visits": 14,
+      "iso": "BD"
+    },
+    {
       "name": "Switzerland",
       "views": 22,
       "visits": 14,
       "iso": "CH"
-    },
-    {
-      "name": "Bangladesh",
-      "views": 13,
-      "visits": 13,
-      "iso": "BD"
-    },
-    {
-      "name": "Japan",
-      "views": 39,
-      "visits": 13,
-      "iso": "JP"
     },
     {
       "name": "Spain",
@@ -996,6 +997,12 @@
       "iso": "CZ"
     },
     {
+      "name": "Egypt",
+      "views": 2,
+      "visits": 2,
+      "iso": "EG"
+    },
+    {
       "name": "Greece",
       "views": 2,
       "visits": 2,
@@ -1018,6 +1025,12 @@
       "views": 2,
       "visits": 2,
       "iso": "MD"
+    },
+    {
+      "name": "Nepal",
+      "views": 2,
+      "visits": 2,
+      "iso": "NP"
     },
     {
       "name": "North Macedonia",
@@ -1078,12 +1091,6 @@
       "views": 1,
       "visits": 1,
       "iso": "EC"
-    },
-    {
-      "name": "Egypt",
-      "views": 1,
-      "visits": 1,
-      "iso": "EG"
     },
     {
       "name": "Estonia",
@@ -1150,12 +1157,6 @@
       "views": 1,
       "visits": 1,
       "iso": "MA"
-    },
-    {
-      "name": "Nepal",
-      "views": 1,
-      "visits": 1,
-      "iso": "NP"
     },
     {
       "name": "Oman",
@@ -1830,6 +1831,11 @@
       "date": "2026-12-11",
       "views": 49,
       "visits": 32
+    },
+    {
+      "date": "2026-12-12",
+      "views": 31,
+      "visits": 26
     }
   ]
 }
