@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -122,27 +122,28 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
-  "pageviews": 8785,
-  "visits": 4459,
+  "pageviews": 8815,
+  "visits": 4486,
   "countries_count": 92,
   "top_pages": [
     {
       "path": "/",
-      "views": 1367
+      "views": 1372
     },
     {
       "path": "/updates/",
-      "views": 650
+      "views": 652
     },
     {
       "path": "/people/",
-      "views": 600
+      "views": 601
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 313
+      "views": 314
     },
     {
       "path": "/people/seirian-sumner/",
@@ -150,7 +151,7 @@
     },
     {
       "path": "/research/",
-      "views": 260
+      "views": 261
     },
     {
       "path": "/people/femi-e-benny/",
@@ -158,11 +159,11 @@
     },
     {
       "path": "/endless-forms/",
-      "views": 219
+      "views": 220
     },
     {
       "path": "/media/",
-      "views": 212
+      "views": 213
     },
     {
       "path": "/people/cintia-oi/",
@@ -170,7 +171,7 @@
     },
     {
       "path": "/contact/",
-      "views": 164
+      "views": 166
     },
     {
       "path": "/people/idris-adams/",
@@ -222,6 +223,10 @@
     },
     {
       "path": "/articles/",
+      "views": 99
+    },
+    {
+      "path": "/people/iona-cunningham-eurich/",
       "views": 98
     },
     {
@@ -229,24 +234,24 @@
       "views": 97
     },
     {
-      "path": "/people/iona-cunningham-eurich/",
-      "views": 97
+      "path": "/people/caroline-chandler/",
+      "views": 93
     },
     {
-      "path": "/people/caroline-chandler/",
-      "views": 92
+      "path": "/people/adam-devenish/",
+      "views": 87
     },
     {
       "path": "/people/lewis-revely/",
       "views": 87
     },
     {
-      "path": "/people/adam-devenish/",
-      "views": 86
-    },
-    {
       "path": "/people/owen-corbett/",
       "views": 84
+    },
+    {
+      "path": "/people/emily-bell/",
+      "views": 81
     },
     {
       "path": "/people/robin-southon/",
@@ -255,10 +260,6 @@
     {
       "path": "/research/evolution/",
       "views": 81
-    },
-    {
-      "path": "/people/emily-bell/",
-      "views": 80
     },
     {
       "path": "/wasplove-game/",
@@ -278,7 +279,7 @@
     },
     {
       "path": "/people/patrick-kennedy/",
-      "views": 68
+      "views": 69
     },
     {
       "path": "/research/ecology/",
@@ -301,24 +302,24 @@
       "views": 53
     },
     {
+      "path": "/wasp-day-2023/",
+      "views": 44
+    },
+    {
       "path": "/soapbox-science/",
       "views": 43
     },
     {
-      "path": "/wasp-day-2023/",
-      "views": 43
+      "path": "/billy-easeman-parasitoid-wasps/",
+      "views": 42
     },
     {
-      "path": "/billy-easeman-parasitoid-wasps/",
-      "views": 40
+      "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
+      "views": 38
     },
     {
       "path": "/research-published-fine-e2-80-90scale-spatial-genetic-structure-of-common-and-declining-bumble-bees-across-an-agricultural-landscape/",
       "views": 38
-    },
-    {
-      "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
-      "views": 37
     },
     {
       "path": "/autumn-2015-welcome-to-four-new-group-members/",
@@ -330,7 +331,7 @@
     },
     {
       "path": "/people/ryan-brock/",
-      "views": 33
+      "views": 34
     },
     {
       "path": "/website/people/",
@@ -338,7 +339,7 @@
     },
     {
       "path": "/zann-teo-jiexin-population-differentiation-of-ammophila-wasps/",
-      "views": 30
+      "views": 31
     },
     {
       "path": "/people/sam-morris/",
@@ -405,16 +406,16 @@
       "views": 19
     },
     {
+      "path": "/how-do-identical-genomes-produce-phenotypic-and-behavioural-diversity/",
+      "views": 18
+    },
+    {
       "path": "/numbers/",
       "views": 18
     },
     {
       "path": "/sophie-staples-assessing-the-impact-of-land-use-on-fluctuating-asymmetry-and-body-size-in-the-common-yellow-jacket-wasp-vespula-vulgaris/",
       "views": 18
-    },
-    {
-      "path": "/how-do-identical-genomes-produce-phenotypic-and-behavioural-diversity/",
-      "views": 17
     },
     {
       "path": "/website/media/",
@@ -445,6 +446,10 @@
       "views": 14
     },
     {
+      "path": "/citizen-science-for-the-win/",
+      "views": 13
+    },
+    {
       "path": "/colony-size-predicts-division-of-labour-in-attine-ants/",
       "views": 13
     },
@@ -459,10 +464,6 @@
     {
       "path": "/why-fly-half-way-across-the-world-to-trinidad-when-there-are-plenty-of-wasps-drowning-in-my-lemonade-in-peckham/",
       "views": 13
-    },
-    {
-      "path": "/citizen-science-for-the-win/",
-      "views": 12
     },
     {
       "path": "/sreya-magar-evolution-of-prey-selection-and-life-history-traits-in-sphecidae-wasps/",
@@ -509,12 +510,12 @@
       "views": 10
     },
     {
-      "path": "/website/people/iona-cunningham-eurich/",
+      "path": "/opening-the-life-sciences-building/",
       "views": 10
     },
     {
-      "path": "/opening-the-life-sciences-building/",
-      "views": 9
+      "path": "/website/people/iona-cunningham-eurich/",
+      "views": 10
     },
     {
       "path": "/kendra-edwards-global-social-wasp-distributions/",
@@ -573,16 +574,16 @@
       "views": 5
     },
     {
+      "path": "/lab-visit-wespenvriend/",
+      "views": 4
+    },
+    {
       "path": "/website/contact/",
       "views": 4
     },
     {
       "path": "/website/people/benjamin-taylor/",
       "views": 4
-    },
-    {
-      "path": "/lab-visit-wespenvriend/",
-      "views": 3
     },
     {
       "path": "/website/people/christopher-wyatt/",
@@ -680,26 +681,26 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3161,
-      "visits": 1580,
+      "views": 3175,
+      "visits": 1594,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1208,
-      "visits": 920,
+      "views": 1212,
+      "visits": 924,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1183,
-      "visits": 698,
+      "views": 1189,
+      "visits": 701,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1907,
-      "visits": 572,
+      "views": 1909,
+      "visits": 574,
       "iso": "GB"
     },
     {
@@ -722,8 +723,8 @@
     },
     {
       "name": "India",
-      "views": 101,
-      "visits": 44,
+      "views": 102,
+      "visits": 45,
       "iso": "IN"
     },
     {
@@ -769,16 +770,16 @@
       "iso": "ES"
     },
     {
+      "name": "South Africa",
+      "views": 14,
+      "visits": 12,
+      "iso": "ZA"
+    },
+    {
       "name": "Pakistan",
       "views": 23,
       "visits": 11,
       "iso": "PK"
-    },
-    {
-      "name": "South Africa",
-      "views": 13,
-      "visits": 11,
-      "iso": "ZA"
     },
     {
       "name": "Republic of Korea",
@@ -835,6 +836,12 @@
       "iso": "TR"
     },
     {
+      "name": "Austria",
+      "views": 8,
+      "visits": 6,
+      "iso": "AT"
+    },
+    {
       "name": "Romania",
       "views": 7,
       "visits": 6,
@@ -857,12 +864,6 @@
       "views": 8,
       "visits": 5,
       "iso": "AU"
-    },
-    {
-      "name": "Austria",
-      "views": 7,
-      "visits": 5,
-      "iso": "AT"
     },
     {
       "name": "Malaysia",
@@ -925,6 +926,12 @@
       "iso": "PE"
     },
     {
+      "name": "Uzbekistan",
+      "views": 4,
+      "visits": 4,
+      "iso": "UZ"
+    },
+    {
       "name": "Venezuela",
       "views": 5,
       "visits": 4,
@@ -965,12 +972,6 @@
       "views": 4,
       "visits": 3,
       "iso": "UA"
-    },
-    {
-      "name": "Uzbekistan",
-      "views": 3,
-      "visits": 3,
-      "iso": "UZ"
     },
     {
       "name": "Algeria",
@@ -1836,6 +1837,11 @@
       "date": "2026-12-12",
       "views": 31,
       "visits": 26
+    },
+    {
+      "date": "2026-12-13",
+      "views": 30,
+      "visits": 27
     }
   ]
 }
