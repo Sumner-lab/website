@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -123,35 +123,36 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
-  "pageviews": 8815,
-  "visits": 4486,
+  "pageviews": 8851,
+  "visits": 4510,
   "countries_count": 92,
   "top_pages": [
     {
       "path": "/",
-      "views": 1372
+      "views": 1378
     },
     {
       "path": "/updates/",
-      "views": 652
+      "views": 654
     },
     {
       "path": "/people/",
-      "views": 601
+      "views": 605
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 314
+      "views": 317
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 298
+      "views": 300
     },
     {
       "path": "/research/",
-      "views": 261
+      "views": 263
     },
     {
       "path": "/people/femi-e-benny/",
@@ -175,18 +176,18 @@
     },
     {
       "path": "/people/idris-adams/",
-      "views": 155
+      "views": 156
     },
     {
       "path": "/people/christopher-wyatt/",
       "views": 150
     },
     {
-      "path": "/people/alex-cerqueira-de-araujo/",
-      "views": 139
+      "path": "/people/benjamin-taylor/",
+      "views": 140
     },
     {
-      "path": "/people/benjamin-taylor/",
+      "path": "/people/alex-cerqueira-de-araujo/",
       "views": 139
     },
     {
@@ -199,7 +200,7 @@
     },
     {
       "path": "/people/alessandro-cini/",
-      "views": 113
+      "views": 114
     },
     {
       "path": "/big-wasp-survey/",
@@ -207,7 +208,7 @@
     },
     {
       "path": "/people/daisy-taylor/",
-      "views": 105
+      "views": 108
     },
     {
       "path": "/people/sam-duckerin/",
@@ -226,12 +227,12 @@
       "views": 99
     },
     {
-      "path": "/people/iona-cunningham-eurich/",
+      "path": "/people/emeline-favreau/",
       "views": 98
     },
     {
-      "path": "/people/emeline-favreau/",
-      "views": 97
+      "path": "/people/iona-cunningham-eurich/",
+      "views": 98
     },
     {
       "path": "/people/caroline-chandler/",
@@ -247,7 +248,11 @@
     },
     {
       "path": "/people/owen-corbett/",
-      "views": 84
+      "views": 85
+    },
+    {
+      "path": "/research/evolution/",
+      "views": 82
     },
     {
       "path": "/people/emily-bell/",
@@ -255,10 +260,6 @@
     },
     {
       "path": "/people/robin-southon/",
-      "views": 81
-    },
-    {
-      "path": "/research/evolution/",
       "views": 81
     },
     {
@@ -279,11 +280,11 @@
     },
     {
       "path": "/people/patrick-kennedy/",
-      "views": 69
+      "views": 70
     },
     {
       "path": "/research/ecology/",
-      "views": 63
+      "views": 64
     },
     {
       "path": "/people/sandra-moreno/",
@@ -303,15 +304,15 @@
     },
     {
       "path": "/wasp-day-2023/",
-      "views": 44
+      "views": 45
+    },
+    {
+      "path": "/billy-easeman-parasitoid-wasps/",
+      "views": 43
     },
     {
       "path": "/soapbox-science/",
       "views": 43
-    },
-    {
-      "path": "/billy-easeman-parasitoid-wasps/",
-      "views": 42
     },
     {
       "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
@@ -331,7 +332,7 @@
     },
     {
       "path": "/people/ryan-brock/",
-      "views": 34
+      "views": 36
     },
     {
       "path": "/website/people/",
@@ -358,11 +359,11 @@
       "views": 27
     },
     {
-      "path": "/in2science-a-level-student-blog/",
-      "views": 25
+      "path": "/what-roles-do-wasps-play-in-nature/",
+      "views": 27
     },
     {
-      "path": "/what-roles-do-wasps-play-in-nature/",
+      "path": "/in2science-a-level-student-blog/",
       "views": 25
     },
     {
@@ -681,32 +682,32 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3175,
-      "visits": 1594,
+      "views": 3190,
+      "visits": 1605,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1212,
-      "visits": 924,
+      "views": 1217,
+      "visits": 927,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1189,
-      "visits": 701,
+      "views": 1196,
+      "visits": 704,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1909,
-      "visits": 574,
+      "views": 1916,
+      "visits": 579,
       "iso": "GB"
     },
     {
       "name": "Germany",
-      "views": 175,
-      "visits": 105,
+      "views": 176,
+      "visits": 106,
       "iso": "DE"
     },
     {
@@ -974,6 +975,12 @@
       "iso": "UA"
     },
     {
+      "name": "United Arab Emirates",
+      "views": 3,
+      "visits": 3,
+      "iso": "AE"
+    },
+    {
       "name": "Algeria",
       "views": 2,
       "visits": 2,
@@ -1050,12 +1057,6 @@
       "views": 2,
       "visits": 2,
       "iso": "SY"
-    },
-    {
-      "name": "United Arab Emirates",
-      "views": 2,
-      "visits": 2,
-      "iso": "AE"
     },
     {
       "name": "Armenia",
@@ -1842,6 +1843,11 @@
       "date": "2026-12-13",
       "views": 30,
       "visits": 27
+    },
+    {
+      "date": "2026-12-14",
+      "views": 36,
+      "visits": 24
     }
   ]
 }

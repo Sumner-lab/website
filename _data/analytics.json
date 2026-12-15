@@ -1,42 +1,36 @@
 {
   "connected": true,
-  "updated": "2026-12-14T07:59:47Z",
+  "updated": "2026-12-15T02:01:10Z",
   "since": "2026-08-14",
   "last7days": {
-    "views": 287,
-    "visits": 205
+    "views": 280,
+    "visits": 201
   },
-  "countries_7d": 24,
+  "countries_7d": 25,
   "top_countries_7d": [
     {
       "name": "China",
-      "views": 113,
-      "visits": 93,
+      "views": 105,
+      "visits": 87,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 40,
-      "visits": 39,
+      "views": 39,
+      "visits": 36,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 38,
-      "visits": 20,
+      "views": 41,
+      "visits": 22,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 52,
-      "visits": 15,
+      "views": 55,
+      "visits": 20,
       "iso": "GB"
-    },
-    {
-      "name": "Germany",
-      "views": 6,
-      "visits": 5,
-      "iso": "DE"
     },
     {
       "name": "India",
@@ -51,15 +45,15 @@
       "iso": "JP"
     },
     {
+      "name": "Germany",
+      "views": 5,
+      "visits": 4,
+      "iso": "DE"
+    },
+    {
       "name": "HK",
       "views": 3,
       "visits": 3
-    },
-    {
-      "name": "Bangladesh",
-      "views": 2,
-      "visits": 2,
-      "iso": "BD"
     },
     {
       "name": "FR",
@@ -73,16 +67,16 @@
       "iso": "PH"
     },
     {
-      "name": "Portugal",
-      "views": 2,
-      "visits": 2,
-      "iso": "PT"
-    },
-    {
       "name": "Austria",
       "views": 1,
       "visits": 1,
       "iso": "AT"
+    },
+    {
+      "name": "Bangladesh",
+      "views": 1,
+      "visits": 1,
+      "iso": "BD"
     },
     {
       "name": "Brazil",
@@ -121,6 +115,12 @@
       "iso": "PE"
     },
     {
+      "name": "Portugal",
+      "views": 1,
+      "visits": 1,
+      "iso": "PT"
+    },
+    {
       "name": "South Africa",
       "views": 1,
       "visits": 1,
@@ -128,7 +128,7 @@
     },
     {
       "name": "Switzerland",
-      "views": 3,
+      "views": 1,
       "visits": 1,
       "iso": "CH"
     },
@@ -142,6 +142,12 @@
       "views": 1,
       "visits": 1,
       "iso": "TH"
+    },
+    {
+      "name": "United Arab Emirates",
+      "views": 1,
+      "visits": 1,
+      "iso": "AE"
     },
     {
       "name": "Uzbekistan",
