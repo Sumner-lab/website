@@ -129,7 +129,7 @@
   ],
   "pageviews": 8894,
   "visits": 4538,
-  "countries_count": 96,
+  "countries_count": 93,
   "top_pages": [
     {
       "path": "/",
@@ -1108,20 +1108,10 @@
       "iso": "ET"
     },
     {
-      "name": "FR",
-      "views": 1,
-      "visits": 1
-    },
-    {
       "name": "Guatemala",
       "views": 1,
       "visits": 1,
       "iso": "GT"
-    },
-    {
-      "name": "HK",
-      "views": 1,
-      "visits": 1
     },
     {
       "name": "Honduras",
@@ -1206,11 +1196,6 @@
       "views": 1,
       "visits": 1,
       "iso": "SI"
-    },
-    {
-      "name": "TW",
-      "views": 1,
-      "visits": 1
     },
     {
       "name": "Uruguay",
