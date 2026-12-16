@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -124,27 +124,28 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
-  "pageviews": 8851,
-  "visits": 4510,
-  "countries_count": 92,
+  "pageviews": 8894,
+  "visits": 4538,
+  "countries_count": 96,
   "top_pages": [
     {
       "path": "/",
-      "views": 1378
+      "views": 1391
     },
     {
       "path": "/updates/",
-      "views": 654
+      "views": 659
     },
     {
       "path": "/people/",
-      "views": 605
+      "views": 607
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 317
+      "views": 319
     },
     {
       "path": "/people/seirian-sumner/",
@@ -152,11 +153,11 @@
     },
     {
       "path": "/research/",
-      "views": 263
+      "views": 264
     },
     {
       "path": "/people/femi-e-benny/",
-      "views": 251
+      "views": 252
     },
     {
       "path": "/endless-forms/",
@@ -168,11 +169,11 @@
     },
     {
       "path": "/people/cintia-oi/",
-      "views": 190
+      "views": 191
     },
     {
       "path": "/contact/",
-      "views": 166
+      "views": 167
     },
     {
       "path": "/people/idris-adams/",
@@ -200,7 +201,7 @@
     },
     {
       "path": "/people/alessandro-cini/",
-      "views": 114
+      "views": 115
     },
     {
       "path": "/big-wasp-survey/",
@@ -216,7 +217,7 @@
     },
     {
       "path": "/people/romuald-tcheutchoua/",
-      "views": 101
+      "views": 102
     },
     {
       "path": "/research/genomics/",
@@ -228,7 +229,7 @@
     },
     {
       "path": "/people/emeline-favreau/",
-      "views": 98
+      "views": 99
     },
     {
       "path": "/people/iona-cunningham-eurich/",
@@ -240,31 +241,31 @@
     },
     {
       "path": "/people/adam-devenish/",
-      "views": 87
+      "views": 88
     },
     {
       "path": "/people/lewis-revely/",
-      "views": 87
+      "views": 88
     },
     {
       "path": "/people/owen-corbett/",
       "views": 85
     },
     {
-      "path": "/research/evolution/",
-      "views": 82
-    },
-    {
       "path": "/people/emily-bell/",
-      "views": 81
-    },
-    {
-      "path": "/people/robin-southon/",
-      "views": 81
+      "views": 83
     },
     {
       "path": "/wasplove-game/",
-      "views": 79
+      "views": 83
+    },
+    {
+      "path": "/people/robin-southon/",
+      "views": 82
+    },
+    {
+      "path": "/research/evolution/",
+      "views": 82
     },
     {
       "path": "/where-hornets-are-queens/",
@@ -284,19 +285,19 @@
     },
     {
       "path": "/research/ecology/",
-      "views": 64
+      "views": 65
     },
     {
       "path": "/people/sandra-moreno/",
       "views": 62
     },
     {
-      "path": "/eco-flow-a-bioinformatics-ecosystem-for-agri-ecology/",
-      "views": 60
+      "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
+      "views": 61
     },
     {
-      "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
-      "views": 59
+      "path": "/eco-flow-a-bioinformatics-ecosystem-for-agri-ecology/",
+      "views": 60
     },
     {
       "path": "/research/mechanisms/",
@@ -315,11 +316,11 @@
       "views": 43
     },
     {
-      "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
-      "views": 38
+      "path": "/research-published-fine-e2-80-90scale-spatial-genetic-structure-of-common-and-declining-bumble-bees-across-an-agricultural-landscape/",
+      "views": 39
     },
     {
-      "path": "/research-published-fine-e2-80-90scale-spatial-genetic-structure-of-common-and-declining-bumble-bees-across-an-agricultural-landscape/",
+      "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
       "views": 38
     },
     {
@@ -391,6 +392,10 @@
       "views": 20
     },
     {
+      "path": "/tiffene-larose-trait-analysis-motion-tracking-and-spatial-use-in-polistes-wasps/",
+      "views": 20
+    },
+    {
       "path": "/daniel-altair-saureu-velasco-transcriptomics-of-caste-conflict-in-argentine-ants/",
       "views": 19
     },
@@ -400,10 +405,6 @@
     },
     {
       "path": "/lessons-from-the-jungle/",
-      "views": 19
-    },
-    {
-      "path": "/tiffene-larose-trait-analysis-motion-tracking-and-spatial-use-in-polistes-wasps/",
       "views": 19
     },
     {
@@ -682,26 +683,26 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3190,
-      "visits": 1605,
+      "views": 3205,
+      "visits": 1616,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1217,
-      "visits": 927,
+      "views": 1220,
+      "visits": 929,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1196,
-      "visits": 704,
+      "views": 1199,
+      "visits": 705,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1916,
-      "visits": 579,
+      "views": 1922,
+      "visits": 581,
       "iso": "GB"
     },
     {
@@ -712,8 +713,8 @@
     },
     {
       "name": "Brazil",
-      "views": 303,
-      "visits": 70,
+      "views": 304,
+      "visits": 71,
       "iso": "BR"
     },
     {
@@ -741,6 +742,12 @@
       "iso": "NL"
     },
     {
+      "name": "Switzerland",
+      "views": 29,
+      "visits": 18,
+      "iso": "CH"
+    },
+    {
       "name": "Italy",
       "views": 26,
       "visits": 17,
@@ -757,12 +764,6 @@
       "views": 14,
       "visits": 14,
       "iso": "BD"
-    },
-    {
-      "name": "Switzerland",
-      "views": 22,
-      "visits": 14,
-      "iso": "CH"
     },
     {
       "name": "Spain",
@@ -783,6 +784,12 @@
       "iso": "PK"
     },
     {
+      "name": "Colombia",
+      "views": 17,
+      "visits": 10,
+      "iso": "CO"
+    },
+    {
       "name": "Republic of Korea",
       "views": 18,
       "visits": 10,
@@ -793,12 +800,6 @@
       "views": 12,
       "visits": 10,
       "iso": "VN"
-    },
-    {
-      "name": "Colombia",
-      "views": 16,
-      "visits": 9,
-      "iso": "CO"
     },
     {
       "name": "Mexico",
@@ -829,6 +830,12 @@
       "views": 7,
       "visits": 7,
       "iso": "PT"
+    },
+    {
+      "name": "Sweden",
+      "views": 12,
+      "visits": 7,
+      "iso": "SE"
     },
     {
       "name": "Turkey",
@@ -879,12 +886,6 @@
       "iso": "RU"
     },
     {
-      "name": "Sweden",
-      "views": 10,
-      "visits": 5,
-      "iso": "SE"
-    },
-    {
       "name": "Thailand",
       "views": 6,
       "visits": 5,
@@ -892,7 +893,7 @@
     },
     {
       "name": "Belgium",
-      "views": 13,
+      "views": 14,
       "visits": 4,
       "iso": "BE"
     },
@@ -1107,10 +1108,26 @@
       "iso": "ET"
     },
     {
+      "name": "FR",
+      "views": 1,
+      "visits": 1
+    },
+    {
       "name": "Guatemala",
       "views": 1,
       "visits": 1,
       "iso": "GT"
+    },
+    {
+      "name": "HK",
+      "views": 1,
+      "visits": 1
+    },
+    {
+      "name": "Honduras",
+      "views": 1,
+      "visits": 1,
+      "iso": "HN"
     },
     {
       "name": "Iceland",
@@ -1189,6 +1206,11 @@
       "views": 1,
       "visits": 1,
       "iso": "SI"
+    },
+    {
+      "name": "TW",
+      "views": 1,
+      "visits": 1
     },
     {
       "name": "Uruguay",
@@ -1848,6 +1870,11 @@
       "date": "2026-12-14",
       "views": 36,
       "visits": 24
+    },
+    {
+      "date": "2026-12-15",
+      "views": 43,
+      "visits": 28
     }
   ]
 }
