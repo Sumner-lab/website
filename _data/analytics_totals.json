@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -125,12 +125,17 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
-  "pageviews": 8894,
-  "visits": 4538,
-  "countries_count": 93,
+  "pageviews": 8971,
+  "visits": 4593,
+  "countries_count": 98,
   "top_pages": [
+    {
+      "path": "/people/",
+      "views": 1607
+    },
     {
       "path": "/",
       "views": 1391
@@ -138,10 +143,6 @@
     {
       "path": "/updates/",
       "views": 659
-    },
-    {
-      "path": "/people/",
-      "views": 607
     },
     {
       "path": "/wasp-picnic-survey-2026/",
@@ -683,26 +684,26 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3205,
-      "visits": 1616,
+      "views": 3231,
+      "visits": 1636,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1220,
-      "visits": 929,
+      "views": 1230,
+      "visits": 938,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1199,
-      "visits": 705,
+      "views": 1211,
+      "visits": 713,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1922,
-      "visits": 581,
+      "views": 1933,
+      "visits": 585,
       "iso": "GB"
     },
     {
@@ -713,8 +714,8 @@
     },
     {
       "name": "Brazil",
-      "views": 304,
-      "visits": 71,
+      "views": 305,
+      "visits": 72,
       "iso": "BR"
     },
     {
@@ -725,8 +726,8 @@
     },
     {
       "name": "India",
-      "views": 102,
-      "visits": 45,
+      "views": 106,
+      "visits": 47,
       "iso": "IN"
     },
     {
@@ -755,8 +756,8 @@
     },
     {
       "name": "Japan",
-      "views": 41,
-      "visits": 15,
+      "views": 42,
+      "visits": 16,
       "iso": "JP"
     },
     {
@@ -808,16 +809,16 @@
       "iso": "MX"
     },
     {
+      "name": "Trinidad and Tobago",
+      "views": 9,
+      "visits": 9,
+      "iso": "TT"
+    },
+    {
       "name": "Philippines",
       "views": 9,
       "visits": 8,
       "iso": "PH"
-    },
-    {
-      "name": "Trinidad and Tobago",
-      "views": 8,
-      "visits": 8,
-      "iso": "TT"
     },
     {
       "name": "Argentina",
@@ -928,6 +929,12 @@
       "iso": "PE"
     },
     {
+      "name": "Poland",
+      "views": 6,
+      "visits": 4,
+      "iso": "PL"
+    },
+    {
       "name": "Uzbekistan",
       "views": 4,
       "visits": 4,
@@ -962,12 +969,6 @@
       "views": 12,
       "visits": 3,
       "iso": "NZ"
-    },
-    {
-      "name": "Poland",
-      "views": 5,
-      "visits": 3,
-      "iso": "PL"
     },
     {
       "name": "Ukraine",
@@ -1012,16 +1013,32 @@
       "iso": "EG"
     },
     {
+      "name": "GG",
+      "views": 3,
+      "visits": 2
+    },
+    {
       "name": "Greece",
       "views": 2,
       "visits": 2,
       "iso": "GR"
     },
     {
+      "name": "HK",
+      "views": 2,
+      "visits": 2
+    },
+    {
       "name": "Hungary",
       "views": 2,
       "visits": 2,
       "iso": "HU"
+    },
+    {
+      "name": "Iceland",
+      "views": 3,
+      "visits": 2,
+      "iso": "IS"
     },
     {
       "name": "Kazakhstan",
@@ -1090,6 +1107,12 @@
       "iso": "CV"
     },
     {
+      "name": "Costa Rica",
+      "views": 2,
+      "visits": 1,
+      "iso": "CR"
+    },
+    {
       "name": "Ecuador",
       "views": 1,
       "visits": 1,
@@ -1108,6 +1131,11 @@
       "iso": "ET"
     },
     {
+      "name": "FR",
+      "views": 1,
+      "visits": 1
+    },
+    {
       "name": "Guatemala",
       "views": 1,
       "visits": 1,
@@ -1118,12 +1146,6 @@
       "views": 1,
       "visits": 1,
       "iso": "HN"
-    },
-    {
-      "name": "Iceland",
-      "views": 2,
-      "visits": 1,
-      "iso": "IS"
     },
     {
       "name": "Iraq",
@@ -1196,6 +1218,11 @@
       "views": 1,
       "visits": 1,
       "iso": "SI"
+    },
+    {
+      "name": "TW",
+      "views": 1,
+      "visits": 1
     },
     {
       "name": "Uruguay",
@@ -1860,6 +1887,11 @@
       "date": "2026-12-15",
       "views": 43,
       "visits": 28
+    },
+    {
+      "date": "2026-12-16",
+      "views": 77,
+      "visits": 55
     }
   ]
 }
