@@ -1,95 +1,200 @@
 {
   "connected": true,
-  "updated": "2026-12-17T13:20:19Z",
+  "updated": "2026-12-17T22:12:10Z",
   "since": "2026-08-14",
   "last7days": {
     "views": 288,
     "visits": 208
   },
-  "countries_7d": 14,
+  "countries_7d": 32,
   "top_countries_7d": [
     {
       "name": "China",
-      "views": 40,
-      "visits": 40,
+      "views": 96,
+      "visits": 82,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 40,
-      "visits": 40,
+      "views": 38,
+      "visits": 34,
       "iso": "US"
     },
     {
+      "name": "Singapore",
+      "views": 44,
+      "visits": 22,
+      "iso": "SG"
+    },
+    {
       "name": "United Kingdom",
-      "views": 100,
-      "visits": 30,
+      "views": 46,
+      "visits": 17,
       "iso": "GB"
-    },
-    {
-      "name": "Colombia",
-      "views": 10,
-      "visits": 10,
-      "iso": "CO"
-    },
-    {
-      "name": "FR",
-      "views": 10,
-      "visits": 10
-    },
-    {
-      "name": "Honduras",
-      "views": 10,
-      "visits": 10,
-      "iso": "HN"
     },
     {
       "name": "India",
       "views": 10,
-      "visits": 10,
+      "visits": 7,
       "iso": "IN"
     },
     {
-      "name": "Nepal",
-      "views": 10,
-      "visits": 10,
-      "iso": "NP"
+      "name": "HK",
+      "views": 6,
+      "visits": 6
     },
     {
-      "name": "Portugal",
-      "views": 10,
-      "visits": 10,
-      "iso": "PT"
-    },
-    {
-      "name": "Singapore",
-      "views": 40,
-      "visits": 10,
-      "iso": "SG"
-    },
-    {
-      "name": "Sweden",
-      "views": 10,
-      "visits": 10,
-      "iso": "SE"
-    },
-    {
-      "name": "United Arab Emirates",
-      "views": 10,
-      "visits": 10,
-      "iso": "AE"
+      "name": "Switzerland",
+      "views": 7,
+      "visits": 4,
+      "iso": "CH"
     },
     {
       "name": "Brazil",
-      "views": 10,
-      "visits": 0,
+      "views": 4,
+      "visits": 3,
       "iso": "BR"
     },
     {
+      "name": "FR",
+      "views": 3,
+      "visits": 3
+    },
+    {
+      "name": "Germany",
+      "views": 3,
+      "visits": 3,
+      "iso": "DE"
+    },
+    {
+      "name": "Japan",
+      "views": 3,
+      "visits": 3,
+      "iso": "JP"
+    },
+    {
+      "name": "TW",
+      "views": 3,
+      "visits": 3
+    },
+    {
+      "name": "GG",
+      "views": 3,
+      "visits": 2
+    },
+    {
+      "name": "Sweden",
+      "views": 2,
+      "visits": 2,
+      "iso": "SE"
+    },
+    {
+      "name": "Austria",
+      "views": 1,
+      "visits": 1,
+      "iso": "AT"
+    },
+    {
+      "name": "Bangladesh",
+      "views": 1,
+      "visits": 1,
+      "iso": "BD"
+    },
+    {
+      "name": "Colombia",
+      "views": 1,
+      "visits": 1,
+      "iso": "CO"
+    },
+    {
       "name": "Costa Rica",
-      "views": 10,
-      "visits": 0,
+      "views": 2,
+      "visits": 1,
       "iso": "CR"
+    },
+    {
+      "name": "Denmark",
+      "views": 2,
+      "visits": 1,
+      "iso": "DK"
+    },
+    {
+      "name": "Egypt",
+      "views": 1,
+      "visits": 1,
+      "iso": "EG"
+    },
+    {
+      "name": "Honduras",
+      "views": 1,
+      "visits": 1,
+      "iso": "HN"
+    },
+    {
+      "name": "Iceland",
+      "views": 1,
+      "visits": 1,
+      "iso": "IS"
+    },
+    {
+      "name": "Nepal",
+      "views": 1,
+      "visits": 1,
+      "iso": "NP"
+    },
+    {
+      "name": "Peru",
+      "views": 1,
+      "visits": 1,
+      "iso": "PE"
+    },
+    {
+      "name": "Philippines",
+      "views": 1,
+      "visits": 1,
+      "iso": "PH"
+    },
+    {
+      "name": "Poland",
+      "views": 1,
+      "visits": 1,
+      "iso": "PL"
+    },
+    {
+      "name": "Portugal",
+      "views": 1,
+      "visits": 1,
+      "iso": "PT"
+    },
+    {
+      "name": "South Africa",
+      "views": 1,
+      "visits": 1,
+      "iso": "ZA"
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "views": 1,
+      "visits": 1,
+      "iso": "TT"
+    },
+    {
+      "name": "United Arab Emirates",
+      "views": 1,
+      "visits": 1,
+      "iso": "AE"
+    },
+    {
+      "name": "Uzbekistan",
+      "views": 1,
+      "visits": 1,
+      "iso": "UZ"
+    },
+    {
+      "name": "Belgium",
+      "views": 1,
+      "visits": 0,
+      "iso": "BE"
     }
   ]
 }
