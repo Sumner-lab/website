@@ -131,7 +131,7 @@
   ],
   "pageviews": 9020,
   "visits": 4626,
-  "countries_count": 95,
+  "countries_count": 94,
   "top_pages": [
     {
       "path": "/people/",
@@ -1120,11 +1120,6 @@
       "views": 1,
       "visits": 1,
       "iso": "ET"
-    },
-    {
-      "name": "FR",
-      "views": 1,
-      "visits": 1
     },
     {
       "name": "Guatemala",
