@@ -1,63 +1,47 @@
 {
   "connected": true,
-  "updated": "2026-12-18T22:07:07Z",
+  "updated": "2026-12-19T12:25:14Z",
   "since": "2026-08-14",
   "last7days": {
-    "views": 315,
-    "visits": 225
+    "views": 325,
+    "visits": 230
   },
   "countries_7d": 32,
   "top_countries_7d": [
     {
       "name": "China",
-      "views": 118,
-      "visits": 98,
+      "views": 130,
+      "visits": 102,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 38,
-      "visits": 34,
+      "views": 48,
+      "visits": 35,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 46,
-      "visits": 24,
+      "views": 45,
+      "visits": 23,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 50,
+      "views": 37,
       "visits": 18,
       "iso": "GB"
     },
     {
-      "name": "India",
-      "views": 8,
-      "visits": 5,
-      "iso": "IN"
-    },
-    {
       "name": "Brazil",
-      "views": 4,
-      "visits": 4,
+      "views": 6,
+      "visits": 6,
       "iso": "BR"
     },
     {
-      "name": "FR",
-      "views": 4,
-      "visits": 4
-    },
-    {
-      "name": "HK",
-      "views": 4,
-      "visits": 4
-    },
-    {
       "name": "Japan",
-      "views": 4,
-      "visits": 4,
+      "views": 5,
+      "visits": 5,
       "iso": "JP"
     },
     {
@@ -67,15 +51,32 @@
       "iso": "CH"
     },
     {
+      "name": "FR",
+      "views": 3,
+      "visits": 3
+    },
+    {
       "name": "Germany",
       "views": 3,
       "visits": 3,
       "iso": "DE"
     },
     {
-      "name": "TW",
+      "name": "HK",
       "views": 3,
       "visits": 3
+    },
+    {
+      "name": "India",
+      "views": 5,
+      "visits": 3,
+      "iso": "IN"
+    },
+    {
+      "name": "Colombia",
+      "views": 2,
+      "visits": 2,
+      "iso": "CO"
     },
     {
       "name": "GG",
@@ -83,10 +84,27 @@
       "visits": 2
     },
     {
+      "name": "Ireland",
+      "views": 5,
+      "visits": 2,
+      "iso": "IE"
+    },
+    {
       "name": "Sweden",
       "views": 2,
       "visits": 2,
       "iso": "SE"
+    },
+    {
+      "name": "TW",
+      "views": 2,
+      "visits": 2
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "views": 2,
+      "visits": 2,
+      "iso": "TT"
     },
     {
       "name": "Austria",
@@ -101,22 +119,16 @@
       "iso": "BD"
     },
     {
-      "name": "Colombia",
-      "views": 1,
-      "visits": 1,
-      "iso": "CO"
-    },
-    {
       "name": "Costa Rica",
       "views": 2,
       "visits": 1,
       "iso": "CR"
     },
     {
-      "name": "Denmark",
-      "views": 2,
+      "name": "Ecuador",
+      "views": 1,
       "visits": 1,
-      "iso": "DK"
+      "iso": "EC"
     },
     {
       "name": "Egypt",
@@ -143,34 +155,16 @@
       "iso": "NP"
     },
     {
-      "name": "Philippines",
-      "views": 1,
-      "visits": 1,
-      "iso": "PH"
-    },
-    {
       "name": "Poland",
       "views": 1,
       "visits": 1,
       "iso": "PL"
     },
     {
-      "name": "Portugal",
-      "views": 1,
-      "visits": 1,
-      "iso": "PT"
-    },
-    {
       "name": "South Africa",
       "views": 1,
       "visits": 1,
       "iso": "ZA"
-    },
-    {
-      "name": "Trinidad and Tobago",
-      "views": 1,
-      "visits": 1,
-      "iso": "TT"
     },
     {
       "name": "United Arab Emirates",
@@ -183,6 +177,12 @@
       "views": 1,
       "visits": 1,
       "iso": "UZ"
+    },
+    {
+      "name": "Viet Nam",
+      "views": 1,
+      "visits": 1,
+      "iso": "VN"
     },
     {
       "name": "Belgium",
