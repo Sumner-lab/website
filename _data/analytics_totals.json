@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -128,35 +128,36 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
-  "pageviews": 9079,
-  "visits": 4663,
+  "pageviews": 9130,
+  "visits": 4699,
   "countries_count": 94,
   "top_pages": [
     {
       "path": "/people/",
-      "views": 1611
+      "views": 1614
     },
     {
       "path": "/",
-      "views": 1418
+      "views": 1427
     },
     {
       "path": "/updates/",
-      "views": 671
+      "views": 677
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 320
+      "views": 322
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 305
+      "views": 306
     },
     {
       "path": "/research/",
-      "views": 272
+      "views": 274
     },
     {
       "path": "/people/femi-e-benny/",
@@ -168,7 +169,7 @@
     },
     {
       "path": "/media/",
-      "views": 213
+      "views": 216
     },
     {
       "path": "/people/cintia-oi/",
@@ -176,7 +177,7 @@
     },
     {
       "path": "/contact/",
-      "views": 168
+      "views": 169
     },
     {
       "path": "/people/idris-adams/",
@@ -184,7 +185,7 @@
     },
     {
       "path": "/people/christopher-wyatt/",
-      "views": 150
+      "views": 151
     },
     {
       "path": "/people/alex-cerqueira-de-araujo/",
@@ -212,11 +213,15 @@
     },
     {
       "path": "/people/daisy-taylor/",
-      "views": 109
+      "views": 111
     },
     {
       "path": "/people/sam-duckerin/",
       "views": 106
+    },
+    {
+      "path": "/articles/",
+      "views": 102
     },
     {
       "path": "/people/emeline-favreau/",
@@ -231,16 +236,12 @@
       "views": 100
     },
     {
-      "path": "/articles/",
-      "views": 99
-    },
-    {
       "path": "/people/iona-cunningham-eurich/",
       "views": 98
     },
     {
       "path": "/people/caroline-chandler/",
-      "views": 93
+      "views": 96
     },
     {
       "path": "/people/adam-devenish/",
@@ -248,11 +249,11 @@
     },
     {
       "path": "/people/lewis-revely/",
-      "views": 88
+      "views": 89
     },
     {
       "path": "/people/emily-bell/",
-      "views": 86
+      "views": 87
     },
     {
       "path": "/people/owen-corbett/",
@@ -288,7 +289,7 @@
     },
     {
       "path": "/research/ecology/",
-      "views": 65
+      "views": 67
     },
     {
       "path": "/people/sandra-moreno/",
@@ -304,7 +305,7 @@
     },
     {
       "path": "/research/mechanisms/",
-      "views": 54
+      "views": 55
     },
     {
       "path": "/wasp-day-2023/",
@@ -351,12 +352,12 @@
       "views": 32
     },
     {
-      "path": "/publications/wider/",
+      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
       "views": 30
     },
     {
-      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
-      "views": 29
+      "path": "/publications/wider/",
+      "views": 30
     },
     {
       "path": "/website/updates/",
@@ -371,11 +372,11 @@
       "views": 25
     },
     {
-      "path": "/wasp-collecting-in-the-amazon-brazil-january-2023/",
-      "views": 23
+      "path": "/whats-the-point-of-wasps/",
+      "views": 25
     },
     {
-      "path": "/whats-the-point-of-wasps/",
+      "path": "/wasp-collecting-in-the-amazon-brazil-january-2023/",
       "views": 23
     },
     {
@@ -399,6 +400,10 @@
       "views": 21
     },
     {
+      "path": "/losses-in-behavioural-plasticity-and-the-evolution-of-altruism/",
+      "views": 20
+    },
+    {
       "path": "/louisa-stefani-does-increased-awareness-and-understanding-of-wasps-change-public-perceptions-of-their-importance-and-utility/",
       "views": 20
     },
@@ -412,10 +417,6 @@
     },
     {
       "path": "/how-do-identical-genomes-produce-phenotypic-and-behavioural-diversity/",
-      "views": 18
-    },
-    {
-      "path": "/losses-in-behavioural-plasticity-and-the-evolution-of-altruism/",
       "views": 18
     },
     {
@@ -463,6 +464,10 @@
       "views": 13
     },
     {
+      "path": "/sreya-magar-evolution-of-prey-selection-and-life-history-traits-in-sphecidae-wasps/",
+      "views": 13
+    },
+    {
       "path": "/website/endless-forms/",
       "views": 13
     },
@@ -471,7 +476,7 @@
       "views": 13
     },
     {
-      "path": "/sreya-magar-evolution-of-prey-selection-and-life-history-traits-in-sphecidae-wasps/",
+      "path": "/nextflow-summit-and-hackathon-barcelona-october-2022/",
       "views": 12
     },
     {
@@ -488,10 +493,6 @@
     },
     {
       "path": "/new-paper-published-first-social-wasp-genome-and-more/",
-      "views": 11
-    },
-    {
-      "path": "/nextflow-summit-and-hackathon-barcelona-october-2022/",
       "views": 11
     },
     {
@@ -515,6 +516,10 @@
       "views": 10
     },
     {
+      "path": "/new-paper-highlighted-in-genome-biology-and-evolution/",
+      "views": 10
+    },
+    {
       "path": "/opening-the-life-sciences-building/",
       "views": 10
     },
@@ -524,10 +529,6 @@
     },
     {
       "path": "/kendra-edwards-global-social-wasp-distributions/",
-      "views": 8
-    },
-    {
-      "path": "/new-paper-highlighted-in-genome-biology-and-evolution/",
       "views": 8
     },
     {
@@ -663,6 +664,10 @@
       "views": 1
     },
     {
+      "path": "/research",
+      "views": 1
+    },
+    {
       "path": "/website/jeferson-pedrosa-dos-santos-on-his-six-month-project-with-the-sumner-lab/",
       "views": 1
     },
@@ -686,32 +691,32 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3282,
-      "visits": 1673,
+      "views": 3310,
+      "visits": 1691,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1250,
-      "visits": 949,
+      "views": 1258,
+      "visits": 957,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1221,
-      "visits": 718,
+      "views": 1229,
+      "visits": 722,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1942,
-      "visits": 589,
+      "views": 1943,
+      "visits": 590,
       "iso": "GB"
     },
     {
       "name": "Germany",
-      "views": 176,
-      "visits": 106,
+      "views": 178,
+      "visits": 107,
       "iso": "DE"
     },
     {
@@ -728,8 +733,8 @@
     },
     {
       "name": "India",
-      "views": 106,
-      "visits": 47,
+      "views": 107,
+      "visits": 48,
       "iso": "IN"
     },
     {
@@ -770,9 +775,15 @@
     },
     {
       "name": "Spain",
-      "views": 18,
-      "visits": 13,
+      "views": 19,
+      "visits": 14,
       "iso": "ES"
+    },
+    {
+      "name": "Republic of Korea",
+      "views": 20,
+      "visits": 12,
+      "iso": "KR"
     },
     {
       "name": "South Africa",
@@ -797,12 +808,6 @@
       "views": 13,
       "visits": 11,
       "iso": "VN"
-    },
-    {
-      "name": "Republic of Korea",
-      "views": 18,
-      "visits": 10,
-      "iso": "KR"
     },
     {
       "name": "Trinidad and Tobago",
@@ -1884,6 +1889,11 @@
       "date": "2026-12-18",
       "views": 59,
       "visits": 37
+    },
+    {
+      "date": "2026-12-19",
+      "views": 51,
+      "visits": 36
     }
   ]
 }
