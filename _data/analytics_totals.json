@@ -135,7 +135,7 @@
   ],
   "pageviews": 9242,
   "visits": 4769,
-  "countries_count": 95,
+  "countries_count": 94,
   "top_pages": [
     {
       "path": "/people/",
@@ -1212,11 +1212,6 @@
       "views": 1,
       "visits": 1,
       "iso": "SI"
-    },
-    {
-      "name": "TW",
-      "views": 1,
-      "visits": 1
     },
     {
       "name": "Uruguay",
