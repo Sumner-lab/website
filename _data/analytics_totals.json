@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -131,23 +131,24 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
-  "pageviews": 9242,
-  "visits": 4769,
+  "pageviews": 9279,
+  "visits": 4800,
   "countries_count": 94,
   "top_pages": [
     {
       "path": "/people/",
-      "views": 1620
+      "views": 1621
     },
     {
       "path": "/",
-      "views": 1446
+      "views": 1454
     },
     {
       "path": "/updates/",
-      "views": 689
+      "views": 694
     },
     {
       "path": "/wasp-picnic-survey-2026/",
@@ -155,7 +156,7 @@
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 307
+      "views": 308
     },
     {
       "path": "/research/",
@@ -195,7 +196,7 @@
     },
     {
       "path": "/people/benjamin-taylor/",
-      "views": 142
+      "views": 143
     },
     {
       "path": "/publications/",
@@ -203,7 +204,7 @@
     },
     {
       "path": "/science-communication/",
-      "views": 122
+      "views": 123
     },
     {
       "path": "/big-wasp-survey/",
@@ -223,7 +224,7 @@
     },
     {
       "path": "/articles/",
-      "views": 104
+      "views": 105
     },
     {
       "path": "/people/emeline-favreau/",
@@ -259,7 +260,7 @@
     },
     {
       "path": "/wasplove-game/",
-      "views": 87
+      "views": 88
     },
     {
       "path": "/people/owen-corbett/",
@@ -275,7 +276,7 @@
     },
     {
       "path": "/where-hornets-are-queens/",
-      "views": 78
+      "views": 79
     },
     {
       "path": "/people/patrick-kennedy/",
@@ -287,7 +288,7 @@
     },
     {
       "path": "/people/fernando-duarte/",
-      "views": 70
+      "views": 73
     },
     {
       "path": "/research/ecology/",
@@ -295,7 +296,7 @@
     },
     {
       "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
-      "views": 63
+      "views": 66
     },
     {
       "path": "/people/sandra-moreno/",
@@ -326,15 +327,15 @@
       "views": 41
     },
     {
+      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
+      "views": 38
+    },
+    {
       "path": "/murder-hornet-collection-and-visit-to-wasp-farmers-in-japan/",
       "views": 38
     },
     {
       "path": "/autumn-2015-welcome-to-four-new-group-members/",
-      "views": 36
-    },
-    {
-      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
       "views": 36
     },
     {
@@ -346,6 +347,10 @@
       "views": 33
     },
     {
+      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
+      "views": 32
+    },
+    {
       "path": "/website/people/",
       "views": 32
     },
@@ -354,16 +359,12 @@
       "views": 32
     },
     {
-      "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
-      "views": 30
-    },
-    {
       "path": "/publications/wider/",
-      "views": 30
+      "views": 31
     },
     {
       "path": "/what-roles-do-wasps-play-in-nature/",
-      "views": 28
+      "views": 30
     },
     {
       "path": "/website/updates/",
@@ -406,15 +407,15 @@
       "views": 21
     },
     {
-      "path": "/jeferson-pedrosa-dos-santos-on-his-six-month-project-with-the-sumner-lab/",
-      "views": 20
-    },
-    {
       "path": "/louisa-stefani-does-increased-awareness-and-understanding-of-wasps-change-public-perceptions-of-their-importance-and-utility/",
-      "views": 20
+      "views": 21
     },
     {
       "path": "/tiffene-larose-trait-analysis-motion-tracking-and-spatial-use-in-polistes-wasps/",
+      "views": 21
+    },
+    {
+      "path": "/jeferson-pedrosa-dos-santos-on-his-six-month-project-with-the-sumner-lab/",
       "views": 20
     },
     {
@@ -466,6 +467,10 @@
       "views": 13
     },
     {
+      "path": "/david-blahout-pollination-syndromes-and-wasps-as-pollinators/",
+      "views": 13
+    },
+    {
       "path": "/hoi-lam-daisy-choi-investigating-the-evolutionary-patterns-of-diets-and-predatory-wasps/",
       "views": 13
     },
@@ -496,10 +501,6 @@
     {
       "path": "/wasps-matter/",
       "views": 12
-    },
-    {
-      "path": "/david-blahout-pollination-syndromes-and-wasps-as-pollinators/",
-      "views": 11
     },
     {
       "path": "/extensive-local-gene-duplication-and-functional-divergence-among-paralogs-in-atlantic-salmon/",
@@ -693,26 +694,26 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3350,
-      "visits": 1721,
+      "views": 3369,
+      "visits": 1737,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1289,
-      "visits": 972,
+      "views": 1292,
+      "visits": 975,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1246,
-      "visits": 729,
+      "views": 1257,
+      "visits": 737,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1945,
-      "visits": 592,
+      "views": 1946,
+      "visits": 593,
       "iso": "GB"
     },
     {
@@ -723,8 +724,8 @@
     },
     {
       "name": "Brazil",
-      "views": 316,
-      "visits": 81,
+      "views": 317,
+      "visits": 82,
       "iso": "BR"
     },
     {
@@ -753,8 +754,8 @@
     },
     {
       "name": "Japan",
-      "views": 44,
-      "visits": 18,
+      "views": 45,
+      "visits": 19,
       "iso": "JP"
     },
     {
@@ -974,6 +975,12 @@
       "iso": "KE"
     },
     {
+      "name": "Moldova",
+      "views": 3,
+      "visits": 3,
+      "iso": "MD"
+    },
+    {
       "name": "New Zealand",
       "views": 12,
       "visits": 3,
@@ -1050,12 +1057,6 @@
       "views": 2,
       "visits": 2,
       "iso": "KZ"
-    },
-    {
-      "name": "Moldova",
-      "views": 2,
-      "visits": 2,
-      "iso": "MD"
     },
     {
       "name": "Nepal",
@@ -1905,6 +1906,11 @@
     {
       "date": "2026-12-21",
       "views": 41,
+      "visits": 31
+    },
+    {
+      "date": "2026-12-22",
+      "views": 37,
       "visits": 31
     }
   ]
