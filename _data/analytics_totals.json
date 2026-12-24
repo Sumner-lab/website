@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -132,7 +132,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "pageviews": 9279,
   "visits": 4800,
@@ -140,15 +141,15 @@
   "top_pages": [
     {
       "path": "/people/",
-      "views": 1621
+      "views": 1624
     },
     {
       "path": "/",
-      "views": 1454
+      "views": 1468
     },
     {
       "path": "/updates/",
-      "views": 694
+      "views": 700
     },
     {
       "path": "/wasp-picnic-survey-2026/",
@@ -172,15 +173,15 @@
     },
     {
       "path": "/media/",
-      "views": 219
+      "views": 220
     },
     {
       "path": "/people/cintia-oi/",
-      "views": 197
+      "views": 198
     },
     {
       "path": "/contact/",
-      "views": 172
+      "views": 173
     },
     {
       "path": "/people/idris-adams/",
@@ -192,7 +193,7 @@
     },
     {
       "path": "/people/alex-cerqueira-de-araujo/",
-      "views": 143
+      "views": 145
     },
     {
       "path": "/people/benjamin-taylor/",
@@ -200,7 +201,7 @@
     },
     {
       "path": "/publications/",
-      "views": 132
+      "views": 133
     },
     {
       "path": "/science-communication/",
@@ -228,7 +229,7 @@
     },
     {
       "path": "/people/emeline-favreau/",
-      "views": 103
+      "views": 104
     },
     {
       "path": "/people/romuald-tcheutchoua/",
@@ -247,20 +248,20 @@
       "views": 98
     },
     {
+      "path": "/people/emily-bell/",
+      "views": 91
+    },
+    {
       "path": "/people/lewis-revely/",
+      "views": 90
+    },
+    {
+      "path": "/wasplove-game/",
       "views": 90
     },
     {
       "path": "/people/adam-devenish/",
       "views": 89
-    },
-    {
-      "path": "/people/emily-bell/",
-      "views": 89
-    },
-    {
-      "path": "/wasplove-game/",
-      "views": 88
     },
     {
       "path": "/people/owen-corbett/",
@@ -276,11 +277,11 @@
     },
     {
       "path": "/where-hornets-are-queens/",
-      "views": 79
+      "views": 81
     },
     {
       "path": "/people/patrick-kennedy/",
-      "views": 77
+      "views": 79
     },
     {
       "path": "/website/",
@@ -320,6 +321,10 @@
     },
     {
       "path": "/soapbox-science/",
+      "views": 43
+    },
+    {
+      "path": "/what-roles-do-wasps-play-in-nature/",
       "views": 43
     },
     {
@@ -363,10 +368,6 @@
       "views": 31
     },
     {
-      "path": "/what-roles-do-wasps-play-in-nature/",
-      "views": 30
-    },
-    {
       "path": "/website/updates/",
       "views": 27
     },
@@ -380,6 +381,10 @@
     },
     {
       "path": "/wasp-collecting-in-the-amazon-brazil-january-2023/",
+      "views": 24
+    },
+    {
+      "path": "/what-can-swarm-founding-wasps-tell-us-about-the-evolution-of-sociality/",
       "views": 23
     },
     {
@@ -391,15 +396,15 @@
       "views": 22
     },
     {
-      "path": "/what-can-swarm-founding-wasps-tell-us-about-the-evolution-of-sociality/",
-      "views": 22
-    },
-    {
       "path": "/daniel-altair-saureu-velasco-transcriptomics-of-caste-conflict-in-argentine-ants/",
       "views": 21
     },
     {
       "path": "/dylan-john-evolution-of-nesting-and-prey-use-traits-in-vespid-wasps/",
+      "views": 21
+    },
+    {
+      "path": "/jeferson-pedrosa-dos-santos-on-his-six-month-project-with-the-sumner-lab/",
       "views": 21
     },
     {
@@ -413,10 +418,6 @@
     {
       "path": "/tiffene-larose-trait-analysis-motion-tracking-and-spatial-use-in-polistes-wasps/",
       "views": 21
-    },
-    {
-      "path": "/jeferson-pedrosa-dos-santos-on-his-six-month-project-with-the-sumner-lab/",
-      "views": 20
     },
     {
       "path": "/how-do-identical-genomes-produce-phenotypic-and-behavioural-diversity/",
@@ -443,7 +444,15 @@
       "views": 15
     },
     {
+      "path": "/sreya-magar-evolution-of-prey-selection-and-life-history-traits-in-sphecidae-wasps/",
+      "views": 15
+    },
+    {
       "path": "/citizen-science-for-the-win/",
+      "views": 14
+    },
+    {
+      "path": "/cshl-conference-on-the-biology-genomics-of-social-insects-friends-by-cintia/",
       "views": 14
     },
     {
@@ -479,10 +488,6 @@
       "views": 13
     },
     {
-      "path": "/sreya-magar-evolution-of-prey-selection-and-life-history-traits-in-sphecidae-wasps/",
-      "views": 13
-    },
-    {
       "path": "/website/endless-forms/",
       "views": 13
     },
@@ -492,10 +497,6 @@
     },
     {
       "path": "/congratulations-dr-lewis-revely/",
-      "views": 12
-    },
-    {
-      "path": "/cshl-conference-on-the-biology-genomics-of-social-insects-friends-by-cintia/",
       "views": 12
     },
     {
@@ -567,12 +568,12 @@
       "views": 6
     },
     {
-      "path": "/new-recruits-join-the-lab/",
+      "path": "/iussi-conference-cairns-2014/",
       "views": 6
     },
     {
-      "path": "/iussi-conference-cairns-2014/",
-      "views": 5
+      "path": "/new-recruits-join-the-lab/",
+      "views": 6
     },
     {
       "path": "/no-track/",
@@ -1912,6 +1913,11 @@
       "date": "2026-12-22",
       "views": 37,
       "visits": 31
+    },
+    {
+      "date": "2026-12-23",
+      "views": 0,
+      "visits": 0
     }
   ]
 }
