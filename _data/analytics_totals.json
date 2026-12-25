@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -133,23 +133,24 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
-  "pageviews": 9279,
-  "visits": 4800,
+  "pageviews": 9301,
+  "visits": 4817,
   "countries_count": 94,
   "top_pages": [
     {
       "path": "/people/",
-      "views": 1624
+      "views": 1625
     },
     {
       "path": "/",
-      "views": 1468
+      "views": 1475
     },
     {
       "path": "/updates/",
-      "views": 700
+      "views": 702
     },
     {
       "path": "/wasp-picnic-survey-2026/",
@@ -165,7 +166,7 @@
     },
     {
       "path": "/people/femi-e-benny/",
-      "views": 253
+      "views": 255
     },
     {
       "path": "/endless-forms/",
@@ -197,7 +198,7 @@
     },
     {
       "path": "/people/benjamin-taylor/",
-      "views": 143
+      "views": 144
     },
     {
       "path": "/publications/",
@@ -252,11 +253,11 @@
       "views": 91
     },
     {
-      "path": "/people/lewis-revely/",
-      "views": 90
+      "path": "/wasplove-game/",
+      "views": 91
     },
     {
-      "path": "/wasplove-game/",
+      "path": "/people/lewis-revely/",
       "views": 90
     },
     {
@@ -297,7 +298,7 @@
     },
     {
       "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
-      "views": 66
+      "views": 67
     },
     {
       "path": "/people/sandra-moreno/",
@@ -349,7 +350,7 @@
     },
     {
       "path": "/people/sam-morris/",
-      "views": 33
+      "views": 35
     },
     {
       "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
@@ -377,7 +378,7 @@
     },
     {
       "path": "/in2science-a-level-student-blog/",
-      "views": 25
+      "views": 26
     },
     {
       "path": "/wasp-collecting-in-the-amazon-brazil-january-2023/",
@@ -396,6 +397,10 @@
       "views": 22
     },
     {
+      "path": "/losses-in-behavioural-plasticity-and-the-evolution-of-altruism/",
+      "views": 22
+    },
+    {
       "path": "/daniel-altair-saureu-velasco-transcriptomics-of-caste-conflict-in-argentine-ants/",
       "views": 21
     },
@@ -405,10 +410,6 @@
     },
     {
       "path": "/jeferson-pedrosa-dos-santos-on-his-six-month-project-with-the-sumner-lab/",
-      "views": 21
-    },
-    {
-      "path": "/losses-in-behavioural-plasticity-and-the-evolution-of-altruism/",
       "views": 21
     },
     {
@@ -444,6 +445,10 @@
       "views": 15
     },
     {
+      "path": "/new-paper-highlighted-in-genome-biology-and-evolution/",
+      "views": 15
+    },
+    {
       "path": "/sreya-magar-evolution-of-prey-selection-and-life-history-traits-in-sphecidae-wasps/",
       "views": 15
     },
@@ -456,10 +461,6 @@
       "views": 14
     },
     {
-      "path": "/new-paper-highlighted-in-genome-biology-and-evolution/",
-      "views": 14
-    },
-    {
       "path": "/website/articles/",
       "views": 14
     },
@@ -469,6 +470,10 @@
     },
     {
       "path": "/website/wasp-picnic-survey-2026/",
+      "views": 14
+    },
+    {
+      "path": "/why-fly-half-way-across-the-world-to-trinidad-when-there-are-plenty-of-wasps-drowning-in-my-lemonade-in-peckham/",
       "views": 14
     },
     {
@@ -489,10 +494,6 @@
     },
     {
       "path": "/website/endless-forms/",
-      "views": 13
-    },
-    {
-      "path": "/why-fly-half-way-across-the-world-to-trinidad-when-there-are-plenty-of-wasps-drowning-in-my-lemonade-in-peckham/",
       "views": 13
     },
     {
@@ -536,6 +537,10 @@
       "views": 10
     },
     {
+      "path": "/insights-from-a-nanopore-sequencing-visit-to-newcastle-university/",
+      "views": 8
+    },
+    {
       "path": "/website/publications/",
       "views": 8
     },
@@ -545,10 +550,6 @@
     },
     {
       "path": "/euro-iussi-lausanne-2024/",
-      "views": 7
-    },
-    {
-      "path": "/insights-from-a-nanopore-sequencing-visit-to-newcastle-university/",
       "views": 7
     },
     {
@@ -695,14 +696,14 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3369,
-      "visits": 1737,
+      "views": 3383,
+      "visits": 1746,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1292,
-      "visits": 975,
+      "views": 1296,
+      "visits": 979,
       "iso": "US"
     },
     {
@@ -737,8 +738,8 @@
     },
     {
       "name": "India",
-      "views": 107,
-      "visits": 48,
+      "views": 108,
+      "visits": 49,
       "iso": "IN"
     },
     {
@@ -814,16 +815,16 @@
       "iso": "VN"
     },
     {
+      "name": "Mexico",
+      "views": 10,
+      "visits": 10,
+      "iso": "MX"
+    },
+    {
       "name": "Trinidad and Tobago",
       "views": 10,
       "visits": 10,
       "iso": "TT"
-    },
-    {
-      "name": "Mexico",
-      "views": 9,
-      "visits": 9,
-      "iso": "MX"
     },
     {
       "name": "Philippines",
@@ -886,6 +887,12 @@
       "iso": "AU"
     },
     {
+      "name": "Denmark",
+      "views": 6,
+      "visits": 5,
+      "iso": "DK"
+    },
+    {
       "name": "Malaysia",
       "views": 7,
       "visits": 5,
@@ -914,12 +921,6 @@
       "views": 4,
       "visits": 4,
       "iso": "BO"
-    },
-    {
-      "name": "Denmark",
-      "views": 5,
-      "visits": 4,
-      "iso": "DK"
     },
     {
       "name": "Indonesia",
@@ -1108,6 +1109,12 @@
       "iso": "KH"
     },
     {
+      "name": "Cameroon",
+      "views": 2,
+      "visits": 1,
+      "iso": "CM"
+    },
+    {
       "name": "Cape Verde",
       "views": 1,
       "visits": 1,
@@ -1220,12 +1227,6 @@
       "views": 1,
       "visits": 1,
       "iso": "UY"
-    },
-    {
-      "name": "Cameroon",
-      "views": 1,
-      "visits": 0,
-      "iso": "CM"
     },
     {
       "name": "Ghana",
@@ -1918,6 +1919,11 @@
       "date": "2026-12-23",
       "views": 0,
       "visits": 0
+    },
+    {
+      "date": "2026-12-24",
+      "views": 22,
+      "visits": 17
     }
   ]
 }
