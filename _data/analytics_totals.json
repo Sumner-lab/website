@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -135,10 +135,11 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
-  "pageviews": 9333,
-  "visits": 4840,
+  "pageviews": 9363,
+  "visits": 4859,
   "countries_count": 94,
   "top_pages": [
     {
@@ -697,32 +698,32 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3410,
-      "visits": 1765,
+      "views": 3428,
+      "visits": 1778,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1299,
-      "visits": 981,
+      "views": 1301,
+      "visits": 983,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1258,
-      "visits": 738,
+      "views": 1259,
+      "visits": 739,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1946,
+      "views": 1951,
       "visits": 593,
       "iso": "GB"
     },
     {
       "name": "Germany",
-      "views": 186,
-      "visits": 112,
+      "views": 187,
+      "visits": 113,
       "iso": "DE"
     },
     {
@@ -757,8 +758,8 @@
     },
     {
       "name": "Japan",
-      "views": 45,
-      "visits": 19,
+      "views": 46,
+      "visits": 20,
       "iso": "JP"
     },
     {
@@ -894,6 +895,12 @@
       "iso": "DK"
     },
     {
+      "name": "Indonesia",
+      "views": 12,
+      "visits": 5,
+      "iso": "ID"
+    },
+    {
       "name": "Malaysia",
       "views": 7,
       "visits": 5,
@@ -922,12 +929,6 @@
       "views": 4,
       "visits": 4,
       "iso": "BO"
-    },
-    {
-      "name": "Indonesia",
-      "views": 11,
-      "visits": 4,
-      "iso": "ID"
     },
     {
       "name": "Nigeria",
@@ -1039,7 +1040,7 @@
     },
     {
       "name": "Greece",
-      "views": 2,
+      "views": 3,
       "visits": 2,
       "iso": "GR"
     },
@@ -1930,6 +1931,11 @@
       "date": "2026-12-25",
       "views": 32,
       "visits": 23
+    },
+    {
+      "date": "2026-12-26",
+      "views": 30,
+      "visits": 19
     }
   ]
 }
