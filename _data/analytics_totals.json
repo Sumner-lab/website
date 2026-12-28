@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -136,11 +136,12 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
-  "pageviews": 9363,
-  "visits": 4859,
-  "countries_count": 94,
+  "pageviews": 9397,
+  "visits": 4890,
+  "countries_count": 95,
   "top_pages": [
     {
       "path": "/people/",
@@ -148,19 +149,19 @@
     },
     {
       "path": "/",
-      "views": 1483
+      "views": 1500
     },
     {
       "path": "/updates/",
-      "views": 704
+      "views": 707
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 322
+      "views": 324
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 308
+      "views": 309
     },
     {
       "path": "/research/",
@@ -228,11 +229,11 @@
     },
     {
       "path": "/articles/",
-      "views": 105
+      "views": 106
     },
     {
       "path": "/people/emeline-favreau/",
-      "views": 104
+      "views": 105
     },
     {
       "path": "/people/romuald-tcheutchoua/",
@@ -259,12 +260,12 @@
       "views": 91
     },
     {
-      "path": "/people/lewis-revely/",
+      "path": "/people/adam-devenish/",
       "views": 90
     },
     {
-      "path": "/people/adam-devenish/",
-      "views": 89
+      "path": "/people/lewis-revely/",
+      "views": 90
     },
     {
       "path": "/people/owen-corbett/",
@@ -280,7 +281,7 @@
     },
     {
       "path": "/where-hornets-are-queens/",
-      "views": 81
+      "views": 82
     },
     {
       "path": "/people/patrick-kennedy/",
@@ -296,7 +297,7 @@
     },
     {
       "path": "/research/ecology/",
-      "views": 69
+      "views": 70
     },
     {
       "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
@@ -352,7 +353,7 @@
     },
     {
       "path": "/people/sam-morris/",
-      "views": 35
+      "views": 36
     },
     {
       "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
@@ -391,11 +392,19 @@
       "views": 23
     },
     {
+      "path": "/losses-in-behavioural-plasticity-and-the-evolution-of-altruism/",
+      "views": 23
+    },
+    {
       "path": "/what-can-swarm-founding-wasps-tell-us-about-the-evolution-of-sociality/",
       "views": 23
     },
     {
       "path": "/daniel-altair-saureu-velasco-transcriptomics-of-caste-conflict-in-argentine-ants/",
+      "views": 22
+    },
+    {
+      "path": "/dylan-john-evolution-of-nesting-and-prey-use-traits-in-vespid-wasps/",
       "views": 22
     },
     {
@@ -405,14 +414,6 @@
     {
       "path": "/lonely-potter/",
       "views": 22
-    },
-    {
-      "path": "/losses-in-behavioural-plasticity-and-the-evolution-of-altruism/",
-      "views": 22
-    },
-    {
-      "path": "/dylan-john-evolution-of-nesting-and-prey-use-traits-in-vespid-wasps/",
-      "views": 21
     },
     {
       "path": "/louisa-stefani-does-increased-awareness-and-understanding-of-wasps-change-public-perceptions-of-their-importance-and-utility/",
@@ -443,6 +444,14 @@
       "views": 16
     },
     {
+      "path": "/citizen-science-for-the-win/",
+      "views": 15
+    },
+    {
+      "path": "/cshl-conference-on-the-biology-genomics-of-social-insects-friends-by-cintia/",
+      "views": 15
+    },
+    {
       "path": "/from-brussels-sprouts-to-brachiosaurs-our-science-communication-isnt-always-about-wasps/",
       "views": 15
     },
@@ -453,14 +462,6 @@
     {
       "path": "/sreya-magar-evolution-of-prey-selection-and-life-history-traits-in-sphecidae-wasps/",
       "views": 15
-    },
-    {
-      "path": "/citizen-science-for-the-win/",
-      "views": 14
-    },
-    {
-      "path": "/cshl-conference-on-the-biology-genomics-of-social-insects-friends-by-cintia/",
-      "views": 14
     },
     {
       "path": "/website/articles/",
@@ -559,6 +560,10 @@
       "views": 7
     },
     {
+      "path": "/new-recruits-join-the-lab/",
+      "views": 7
+    },
+    {
       "path": "/seirians-seminar-frenzy/",
       "views": 7
     },
@@ -572,10 +577,6 @@
     },
     {
       "path": "/impact_managed_bees_can_have_on_wild_bumblebees/",
-      "views": 6
-    },
-    {
-      "path": "/new-recruits-join-the-lab/",
       "views": 6
     },
     {
@@ -698,14 +699,14 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3428,
-      "visits": 1778,
+      "views": 3442,
+      "visits": 1789,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1301,
-      "visits": 983,
+      "views": 1312,
+      "visits": 994,
       "iso": "US"
     },
     {
@@ -716,8 +717,8 @@
     },
     {
       "name": "United Kingdom",
-      "views": 1951,
-      "visits": 593,
+      "views": 1955,
+      "visits": 597,
       "iso": "GB"
     },
     {
@@ -751,16 +752,16 @@
       "iso": "IE"
     },
     {
+      "name": "Japan",
+      "views": 48,
+      "visits": 22,
+      "iso": "JP"
+    },
+    {
       "name": "Netherlands",
       "views": 38,
       "visits": 21,
       "iso": "NL"
-    },
-    {
-      "name": "Japan",
-      "views": 46,
-      "visits": 20,
-      "iso": "JP"
     },
     {
       "name": "Switzerland",
@@ -965,6 +966,11 @@
       "views": 3,
       "visits": 3,
       "iso": "AZ"
+    },
+    {
+      "name": "FR",
+      "views": 3,
+      "visits": 3
     },
     {
       "name": "Finland",
@@ -1936,6 +1942,11 @@
       "date": "2026-12-26",
       "views": 30,
       "visits": 19
+    },
+    {
+      "date": "2026-12-27",
+      "views": 34,
+      "visits": 31
     }
   ]
 }
