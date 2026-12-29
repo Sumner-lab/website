@@ -142,7 +142,7 @@
   ],
   "pageviews": 9455,
   "visits": 4936,
-  "countries_count": 97,
+  "countries_count": 94,
   "top_pages": [
     {
       "path": "/people/",
@@ -969,11 +969,6 @@
       "iso": "AZ"
     },
     {
-      "name": "FR",
-      "views": 3,
-      "visits": 3
-    },
-    {
       "name": "Finland",
       "views": 7,
       "visits": 3,
@@ -1154,11 +1149,6 @@
       "iso": "GT"
     },
     {
-      "name": "HK",
-      "views": 1,
-      "visits": 1
-    },
-    {
       "name": "Honduras",
       "views": 1,
       "visits": 1,
@@ -1235,11 +1225,6 @@
       "views": 1,
       "visits": 1,
       "iso": "SI"
-    },
-    {
-      "name": "TW",
-      "views": 1,
-      "visits": 1
     },
     {
       "name": "Uruguay",
