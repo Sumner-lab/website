@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -138,11 +138,12 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
-  "pageviews": 9455,
-  "visits": 4936,
-  "countries_count": 94,
+  "pageviews": 9497,
+  "visits": 4969,
+  "countries_count": 96,
   "top_pages": [
     {
       "path": "/people/",
@@ -150,15 +151,15 @@
     },
     {
       "path": "/",
-      "views": 1521
+      "views": 1533
     },
     {
       "path": "/updates/",
-      "views": 715
+      "views": 721
     },
     {
       "path": "/wasp-picnic-survey-2026/",
-      "views": 324
+      "views": 325
     },
     {
       "path": "/people/seirian-sumner/",
@@ -202,7 +203,7 @@
     },
     {
       "path": "/people/benjamin-taylor/",
-      "views": 145
+      "views": 146
     },
     {
       "path": "/publications/",
@@ -234,11 +235,11 @@
     },
     {
       "path": "/people/emeline-favreau/",
-      "views": 105
+      "views": 106
     },
     {
       "path": "/people/romuald-tcheutchoua/",
-      "views": 102
+      "views": 104
     },
     {
       "path": "/research/genomics/",
@@ -254,7 +255,11 @@
     },
     {
       "path": "/wasplove-game/",
-      "views": 92
+      "views": 94
+    },
+    {
+      "path": "/where-hornets-are-queens/",
+      "views": 94
     },
     {
       "path": "/people/emily-bell/",
@@ -270,19 +275,15 @@
     },
     {
       "path": "/people/owen-corbett/",
-      "views": 86
+      "views": 87
+    },
+    {
+      "path": "/people/robin-southon/",
+      "views": 84
     },
     {
       "path": "/research/evolution/",
       "views": 84
-    },
-    {
-      "path": "/people/robin-southon/",
-      "views": 83
-    },
-    {
-      "path": "/where-hornets-are-queens/",
-      "views": 83
     },
     {
       "path": "/people/patrick-kennedy/",
@@ -341,12 +342,12 @@
       "views": 40
     },
     {
-      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
-      "views": 38
+      "path": "/people/sam-morris/",
+      "views": 39
     },
     {
-      "path": "/people/sam-morris/",
-      "views": 37
+      "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
+      "views": 38
     },
     {
       "path": "/autumn-2015-welcome-to-four-new-group-members/",
@@ -373,11 +374,11 @@
       "views": 31
     },
     {
-      "path": "/website/updates/",
-      "views": 27
+      "path": "/whats-the-point-of-wasps/",
+      "views": 28
     },
     {
-      "path": "/whats-the-point-of-wasps/",
+      "path": "/website/updates/",
       "views": 27
     },
     {
@@ -529,6 +530,10 @@
       "views": 11
     },
     {
+      "path": "/insights-from-a-nanopore-sequencing-visit-to-newcastle-university/",
+      "views": 10
+    },
+    {
       "path": "/kendra-edwards-global-social-wasp-distributions/",
       "views": 10
     },
@@ -539,10 +544,6 @@
     {
       "path": "/website/people/iona-cunningham-eurich/",
       "views": 10
-    },
-    {
-      "path": "/insights-from-a-nanopore-sequencing-visit-to-newcastle-university/",
-      "views": 9
     },
     {
       "path": "/website/publications/",
@@ -700,26 +701,26 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3480,
-      "visits": 1817,
+      "views": 3499,
+      "visits": 1827,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1319,
-      "visits": 999,
+      "views": 1323,
+      "visits": 1003,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1260,
-      "visits": 740,
+      "views": 1263,
+      "visits": 743,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1956,
-      "visits": 598,
+      "views": 1957,
+      "visits": 599,
       "iso": "GB"
     },
     {
@@ -730,8 +731,8 @@
     },
     {
       "name": "Brazil",
-      "views": 317,
-      "visits": 82,
+      "views": 318,
+      "visits": 83,
       "iso": "BR"
     },
     {
@@ -754,20 +755,20 @@
     },
     {
       "name": "Japan",
-      "views": 50,
-      "visits": 24,
+      "views": 51,
+      "visits": 25,
       "iso": "JP"
     },
     {
       "name": "Netherlands",
-      "views": 38,
-      "visits": 21,
+      "views": 39,
+      "visits": 22,
       "iso": "NL"
     },
     {
       "name": "Switzerland",
-      "views": 29,
-      "visits": 18,
+      "views": 30,
+      "visits": 19,
       "iso": "CH"
     },
     {
@@ -801,6 +802,12 @@
       "iso": "ZA"
     },
     {
+      "name": "Viet Nam",
+      "views": 14,
+      "visits": 12,
+      "iso": "VN"
+    },
+    {
       "name": "Colombia",
       "views": 18,
       "visits": 11,
@@ -811,12 +818,6 @@
       "views": 23,
       "visits": 11,
       "iso": "PK"
-    },
-    {
-      "name": "Viet Nam",
-      "views": 13,
-      "visits": 11,
-      "iso": "VN"
     },
     {
       "name": "Mexico",
@@ -832,8 +833,8 @@
     },
     {
       "name": "Turkey",
-      "views": 19,
-      "visits": 9,
+      "views": 20,
+      "visits": 10,
       "iso": "TR"
     },
     {
@@ -841,6 +842,12 @@
       "views": 9,
       "visits": 8,
       "iso": "PH"
+    },
+    {
+      "name": "Sweden",
+      "views": 13,
+      "visits": 8,
+      "iso": "SE"
     },
     {
       "name": "Argentina",
@@ -853,12 +860,6 @@
       "views": 7,
       "visits": 7,
       "iso": "PT"
-    },
-    {
-      "name": "Sweden",
-      "views": 12,
-      "visits": 7,
-      "iso": "SE"
     },
     {
       "name": "Australia",
@@ -909,6 +910,12 @@
       "iso": "MY"
     },
     {
+      "name": "Poland",
+      "views": 7,
+      "visits": 5,
+      "iso": "PL"
+    },
+    {
       "name": "Russian Federation",
       "views": 13,
       "visits": 5,
@@ -933,6 +940,11 @@
       "iso": "BO"
     },
     {
+      "name": "FR",
+      "views": 4,
+      "visits": 4
+    },
+    {
       "name": "Nigeria",
       "views": 4,
       "visits": 4,
@@ -943,12 +955,6 @@
       "views": 4,
       "visits": 4,
       "iso": "PE"
-    },
-    {
-      "name": "Poland",
-      "views": 6,
-      "visits": 4,
-      "iso": "PL"
     },
     {
       "name": "Uzbekistan",
@@ -1047,6 +1053,11 @@
       "iso": "GR"
     },
     {
+      "name": "HK",
+      "views": 2,
+      "visits": 2
+    },
+    {
       "name": "Hungary",
       "views": 2,
       "visits": 2,
@@ -1063,6 +1074,12 @@
       "views": 2,
       "visits": 2,
       "iso": "KZ"
+    },
+    {
+      "name": "Latvia",
+      "views": 2,
+      "visits": 2,
+      "iso": "LV"
     },
     {
       "name": "Nepal",
@@ -1165,12 +1182,6 @@
       "views": 1,
       "visits": 1,
       "iso": "JO"
-    },
-    {
-      "name": "Latvia",
-      "views": 1,
-      "visits": 1,
-      "iso": "LV"
     },
     {
       "name": "Libya",
@@ -1948,6 +1959,11 @@
       "date": "2026-12-28",
       "views": 58,
       "visits": 46
+    },
+    {
+      "date": "2026-12-29",
+      "views": 42,
+      "visits": 33
     }
   ]
 }

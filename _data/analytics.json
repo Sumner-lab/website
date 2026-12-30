@@ -1,30 +1,24 @@
 {
   "connected": true,
-  "updated": "2026-12-29T23:44:32Z",
+  "updated": "2026-12-30T14:29:09Z",
   "since": "2026-08-14",
   "last7days": {
-    "views": 213,
-    "visits": 167
+    "views": 218,
+    "visits": 169
   },
-  "countries_7d": 22,
+  "countries_7d": 25,
   "top_countries_7d": [
     {
       "name": "China",
       "views": 162,
-      "visits": 121,
+      "visits": 115,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 37,
-      "visits": 34,
+      "views": 38,
+      "visits": 35,
       "iso": "US"
-    },
-    {
-      "name": "Singapore",
-      "views": 19,
-      "visits": 16,
-      "iso": "SG"
     },
     {
       "name": "Japan",
@@ -34,14 +28,25 @@
     },
     {
       "name": "FR",
-      "views": 7,
-      "visits": 7
+      "views": 11,
+      "visits": 11
+    },
+    {
+      "name": "Singapore",
+      "views": 11,
+      "visits": 11,
+      "iso": "SG"
     },
     {
       "name": "United Kingdom",
       "views": 11,
       "visits": 6,
       "iso": "GB"
+    },
+    {
+      "name": "HK",
+      "views": 5,
+      "visits": 5
     },
     {
       "name": "Brazil",
@@ -56,15 +61,22 @@
       "iso": "DE"
     },
     {
-      "name": "HK",
+      "name": "Turkey",
       "views": 3,
-      "visits": 3
+      "visits": 3,
+      "iso": "TR"
     },
     {
-      "name": "Turkey",
+      "name": "Netherlands",
       "views": 2,
       "visits": 2,
-      "iso": "TR"
+      "iso": "NL"
+    },
+    {
+      "name": "Poland",
+      "views": 2,
+      "visits": 2,
+      "iso": "PL"
     },
     {
       "name": "Australia",
@@ -97,33 +109,39 @@
       "iso": "ID"
     },
     {
+      "name": "Latvia",
+      "views": 1,
+      "visits": 1,
+      "iso": "LV"
+    },
+    {
       "name": "Mexico",
       "views": 1,
       "visits": 1,
       "iso": "MX"
     },
     {
-      "name": "Moldova",
+      "name": "Sweden",
       "views": 1,
       "visits": 1,
-      "iso": "MD"
+      "iso": "SE"
     },
     {
-      "name": "Netherlands",
+      "name": "Switzerland",
       "views": 1,
       "visits": 1,
-      "iso": "NL"
-    },
-    {
-      "name": "Poland",
-      "views": 1,
-      "visits": 1,
-      "iso": "PL"
+      "iso": "CH"
     },
     {
       "name": "TW",
       "views": 1,
       "visits": 1
+    },
+    {
+      "name": "Viet Nam",
+      "views": 1,
+      "visits": 1,
+      "iso": "VN"
     },
     {
       "name": "Bangladesh",
