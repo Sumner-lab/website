@@ -143,7 +143,7 @@
   ],
   "pageviews": 9497,
   "visits": 4969,
-  "countries_count": 96,
+  "countries_count": 94,
   "top_pages": [
     {
       "path": "/people/",
@@ -940,11 +940,6 @@
       "iso": "BO"
     },
     {
-      "name": "FR",
-      "views": 4,
-      "visits": 4
-    },
-    {
       "name": "Nigeria",
       "views": 4,
       "visits": 4,
@@ -1051,11 +1046,6 @@
       "views": 3,
       "visits": 2,
       "iso": "GR"
-    },
-    {
-      "name": "HK",
-      "views": 2,
-      "visits": 2
     },
     {
       "name": "Hungary",
