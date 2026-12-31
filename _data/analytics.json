@@ -1,58 +1,52 @@
 {
   "connected": true,
-  "updated": "2026-12-30T23:42:26Z",
+  "updated": "2026-12-31T14:40:49Z",
   "since": "2026-08-14",
   "last7days": {
-    "views": 218,
-    "visits": 169
+    "views": 257,
+    "visits": 200
   },
-  "countries_7d": 25,
+  "countries_7d": 28,
   "top_countries_7d": [
     {
       "name": "China",
-      "views": 162,
-      "visits": 115,
+      "views": 148,
+      "visits": 102,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 38,
-      "visits": 35,
+      "views": 36,
+      "visits": 33,
       "iso": "US"
     },
     {
-      "name": "Japan",
-      "views": 12,
-      "visits": 12,
-      "iso": "JP"
-    },
-    {
       "name": "FR",
-      "views": 11,
-      "visits": 11
-    },
-    {
-      "name": "Singapore",
-      "views": 11,
-      "visits": 11,
-      "iso": "SG"
-    },
-    {
-      "name": "United Kingdom",
-      "views": 11,
-      "visits": 6,
-      "iso": "GB"
+      "views": 10,
+      "visits": 10
     },
     {
       "name": "HK",
-      "views": 5,
-      "visits": 5
+      "views": 8,
+      "visits": 8
     },
     {
-      "name": "Brazil",
-      "views": 4,
-      "visits": 4,
-      "iso": "BR"
+      "name": "Japan",
+      "views": 8,
+      "visits": 8,
+      "iso": "JP"
+    },
+    {
+      "name": "United Kingdom",
+      "views": 13,
+      "visits": 8,
+      "iso": "GB"
+    },
+    {
+      "name": "Singapore",
+      "views": 6,
+      "visits": 6,
+      "iso": "SG"
     },
     {
       "name": "Germany",
@@ -67,10 +61,16 @@
       "iso": "TR"
     },
     {
-      "name": "Netherlands",
+      "name": "Brazil",
       "views": 2,
       "visits": 2,
-      "iso": "NL"
+      "iso": "BR"
+    },
+    {
+      "name": "Indonesia",
+      "views": 2,
+      "visits": 2,
+      "iso": "ID"
     },
     {
       "name": "Poland",
@@ -103,10 +103,10 @@
       "iso": "IN"
     },
     {
-      "name": "Indonesia",
+      "name": "Italy",
       "views": 1,
       "visits": 1,
-      "iso": "ID"
+      "iso": "IT"
     },
     {
       "name": "Latvia",
@@ -119,6 +119,18 @@
       "views": 1,
       "visits": 1,
       "iso": "MX"
+    },
+    {
+      "name": "Netherlands",
+      "views": 1,
+      "visits": 1,
+      "iso": "NL"
+    },
+    {
+      "name": "New Zealand",
+      "views": 1,
+      "visits": 1,
+      "iso": "NZ"
     },
     {
       "name": "Sweden",
@@ -144,10 +156,16 @@
       "iso": "VN"
     },
     {
-      "name": "Bangladesh",
+      "name": "Argentina",
       "views": 1,
       "visits": 0,
-      "iso": "BD"
+      "iso": "AR"
+    },
+    {
+      "name": "Colombia",
+      "views": 1,
+      "visits": 0,
+      "iso": "CO"
     },
     {
       "name": "Greece",
