@@ -144,7 +144,7 @@
   ],
   "pageviews": 9536,
   "visits": 5000,
-  "countries_count": 95,
+  "countries_count": 94,
   "top_pages": [
     {
       "path": "/people/",
@@ -909,11 +909,6 @@
       "views": 6,
       "visits": 5,
       "iso": "DK"
-    },
-    {
-      "name": "HK",
-      "views": 5,
-      "visits": 5
     },
     {
       "name": "Malaysia",
