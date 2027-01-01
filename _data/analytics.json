@@ -1,17 +1,17 @@
 {
   "connected": true,
-  "updated": "2026-12-31T23:41:08Z",
+  "updated": "2027-01-01T15:04:48Z",
   "since": "2026-08-14",
   "last7days": {
-    "views": 257,
-    "visits": 200
+    "views": 263,
+    "visits": 206
   },
-  "countries_7d": 28,
+  "countries_7d": 29,
   "top_countries_7d": [
     {
       "name": "China",
-      "views": 148,
-      "visits": 102,
+      "views": 140,
+      "visits": 98,
       "iso": "CN"
     },
     {
@@ -22,25 +22,25 @@
     },
     {
       "name": "FR",
+      "views": 14,
+      "visits": 13
+    },
+    {
+      "name": "United Kingdom",
+      "views": 18,
+      "visits": 12,
+      "iso": "GB"
+    },
+    {
+      "name": "HK",
       "views": 10,
       "visits": 10
     },
     {
-      "name": "HK",
-      "views": 8,
-      "visits": 8
-    },
-    {
       "name": "Japan",
-      "views": 8,
-      "visits": 8,
+      "views": 9,
+      "visits": 9,
       "iso": "JP"
-    },
-    {
-      "name": "United Kingdom",
-      "views": 13,
-      "visits": 8,
-      "iso": "GB"
     },
     {
       "name": "Singapore",
@@ -85,16 +85,10 @@
       "iso": "AU"
     },
     {
-      "name": "Cameroon",
+      "name": "Finland",
       "views": 1,
       "visits": 1,
-      "iso": "CM"
-    },
-    {
-      "name": "Denmark",
-      "views": 1,
-      "visits": 1,
-      "iso": "DK"
+      "iso": "FI"
     },
     {
       "name": "India",
@@ -133,6 +127,12 @@
       "iso": "NZ"
     },
     {
+      "name": "South Africa",
+      "views": 2,
+      "visits": 1,
+      "iso": "ZA"
+    },
+    {
       "name": "Sweden",
       "views": 1,
       "visits": 1,
@@ -160,6 +160,12 @@
       "views": 1,
       "visits": 0,
       "iso": "AR"
+    },
+    {
+      "name": "Canada",
+      "views": 1,
+      "visits": 0,
+      "iso": "CA"
     },
     {
       "name": "Colombia",
