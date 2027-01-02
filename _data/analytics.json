@@ -1,34 +1,40 @@
 {
   "connected": true,
-  "updated": "2027-01-01T23:48:32Z",
+  "updated": "2027-01-02T13:51:29Z",
   "since": "2026-08-14",
   "last7days": {
-    "views": 263,
-    "visits": 206
+    "views": 259,
+    "visits": 211
   },
-  "countries_7d": 29,
+  "countries_7d": 30,
   "top_countries_7d": [
     {
       "name": "China",
-      "views": 140,
-      "visits": 98,
+      "views": 122,
+      "visits": 88,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 36,
-      "visits": 33,
+      "views": 39,
+      "visits": 37,
       "iso": "US"
     },
     {
       "name": "FR",
+      "views": 15,
+      "visits": 14
+    },
+    {
+      "name": "Japan",
       "views": 14,
-      "visits": 13
+      "visits": 14,
+      "iso": "JP"
     },
     {
       "name": "United Kingdom",
-      "views": 18,
-      "visits": 12,
+      "views": 20,
+      "visits": 14,
       "iso": "GB"
     },
     {
@@ -37,22 +43,16 @@
       "visits": 10
     },
     {
-      "name": "Japan",
-      "views": 9,
-      "visits": 9,
-      "iso": "JP"
-    },
-    {
       "name": "Singapore",
-      "views": 6,
-      "visits": 6,
+      "views": 8,
+      "visits": 8,
       "iso": "SG"
     },
     {
-      "name": "Germany",
+      "name": "Brazil",
       "views": 3,
       "visits": 3,
-      "iso": "DE"
+      "iso": "BR"
     },
     {
       "name": "Turkey",
@@ -61,10 +61,10 @@
       "iso": "TR"
     },
     {
-      "name": "Brazil",
+      "name": "Germany",
       "views": 2,
       "visits": 2,
-      "iso": "BR"
+      "iso": "DE"
     },
     {
       "name": "Indonesia",
@@ -125,6 +125,12 @@
       "views": 1,
       "visits": 1,
       "iso": "NZ"
+    },
+    {
+      "name": "Pakistan",
+      "views": 1,
+      "visits": 1,
+      "iso": "PK"
     },
     {
       "name": "South Africa",

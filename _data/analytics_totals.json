@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "method": "per-day-unsampled-v5",
   "counted_dates": [
     "2026-08-14",
@@ -141,11 +141,12 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
-  "pageviews": 9564,
-  "visits": 5023,
-  "countries_count": 94,
+  "pageviews": 9592,
+  "visits": 5051,
+  "countries_count": 95,
   "top_pages": [
     {
       "path": "/people/",
@@ -153,7 +154,7 @@
     },
     {
       "path": "/",
-      "views": 1563
+      "views": 1575
     },
     {
       "path": "/updates/",
@@ -165,11 +166,11 @@
     },
     {
       "path": "/people/seirian-sumner/",
-      "views": 313
+      "views": 314
     },
     {
       "path": "/research/",
-      "views": 281
+      "views": 283
     },
     {
       "path": "/people/femi-e-benny/",
@@ -181,7 +182,7 @@
     },
     {
       "path": "/media/",
-      "views": 221
+      "views": 222
     },
     {
       "path": "/people/cintia-oi/",
@@ -189,7 +190,7 @@
     },
     {
       "path": "/contact/",
-      "views": 175
+      "views": 176
     },
     {
       "path": "/people/idris-adams/",
@@ -209,7 +210,7 @@
     },
     {
       "path": "/publications/",
-      "views": 136
+      "views": 137
     },
     {
       "path": "/science-communication/",
@@ -249,7 +250,7 @@
     },
     {
       "path": "/people/iona-cunningham-eurich/",
-      "views": 100
+      "views": 101
     },
     {
       "path": "/people/caroline-chandler/",
@@ -281,7 +282,7 @@
     },
     {
       "path": "/people/robin-southon/",
-      "views": 86
+      "views": 87
     },
     {
       "path": "/research/evolution/",
@@ -305,7 +306,7 @@
     },
     {
       "path": "/the-lord-of-the-bees-the-microcolony-revolution/",
-      "views": 69
+      "views": 70
     },
     {
       "path": "/people/sandra-moreno/",
@@ -345,7 +346,7 @@
     },
     {
       "path": "/people/sam-morris/",
-      "views": 39
+      "views": 40
     },
     {
       "path": "/expanding-the-spectrum-of-edible-insects-in-europe-the-way-forward/",
@@ -361,7 +362,7 @@
     },
     {
       "path": "/effects-of-agrochemicals-on-ants-just-the-tip-of-the-ant-mound/",
-      "views": 33
+      "views": 34
     },
     {
       "path": "/website/people/",
@@ -388,6 +389,10 @@
       "views": 27
     },
     {
+      "path": "/dylan-john-evolution-of-nesting-and-prey-use-traits-in-vespid-wasps/",
+      "views": 24
+    },
+    {
       "path": "/lessons-from-the-jungle/",
       "views": 24
     },
@@ -398,10 +403,6 @@
     {
       "path": "/wasp-collecting-in-the-amazon-brazil-january-2023/",
       "views": 24
-    },
-    {
-      "path": "/dylan-john-evolution-of-nesting-and-prey-use-traits-in-vespid-wasps/",
-      "views": 23
     },
     {
       "path": "/louisa-stefani-does-increased-awareness-and-understanding-of-wasps-change-public-perceptions-of-their-importance-and-utility/",
@@ -428,6 +429,10 @@
       "views": 21
     },
     {
+      "path": "/from-brussels-sprouts-to-brachiosaurs-our-science-communication-isnt-always-about-wasps/",
+      "views": 18
+    },
+    {
       "path": "/how-do-identical-genomes-produce-phenotypic-and-behavioural-diversity/",
       "views": 18
     },
@@ -438,10 +443,6 @@
     {
       "path": "/sophie-staples-assessing-the-impact-of-land-use-on-fluctuating-asymmetry-and-body-size-in-the-common-yellow-jacket-wasp-vespula-vulgaris/",
       "views": 18
-    },
-    {
-      "path": "/from-brussels-sprouts-to-brachiosaurs-our-science-communication-isnt-always-about-wasps/",
-      "views": 17
     },
     {
       "path": "/website/media/",
@@ -476,6 +477,10 @@
       "views": 14
     },
     {
+      "path": "/david-blahout-pollination-syndromes-and-wasps-as-pollinators/",
+      "views": 14
+    },
+    {
       "path": "/website/articles/",
       "views": 14
     },
@@ -492,11 +497,11 @@
       "views": 13
     },
     {
-      "path": "/david-blahout-pollination-syndromes-and-wasps-as-pollinators/",
+      "path": "/hoi-lam-daisy-choi-investigating-the-evolutionary-patterns-of-diets-and-predatory-wasps/",
       "views": 13
     },
     {
-      "path": "/hoi-lam-daisy-choi-investigating-the-evolutionary-patterns-of-diets-and-predatory-wasps/",
+      "path": "/new-paper-published-first-social-wasp-genome-and-more/",
       "views": 13
     },
     {
@@ -506,10 +511,6 @@
     {
       "path": "/website/endless-forms/",
       "views": 13
-    },
-    {
-      "path": "/new-paper-published-first-social-wasp-genome-and-more/",
-      "views": 12
     },
     {
       "path": "/wasps-matter/",
@@ -584,16 +585,16 @@
       "views": 6
     },
     {
+      "path": "/lab-visit-wespenvriend/",
+      "views": 5
+    },
+    {
       "path": "/no-track/",
       "views": 5
     },
     {
       "path": "/position-available-work-with-us-on-soapbox-science/",
       "views": 5
-    },
-    {
-      "path": "/lab-visit-wespenvriend/",
-      "views": 4
     },
     {
       "path": "/website/contact/",
@@ -703,26 +704,26 @@
   "top_countries": [
     {
       "name": "China",
-      "views": 3523,
-      "visits": 1844,
+      "views": 3532,
+      "visits": 1853,
       "iso": "CN"
     },
     {
       "name": "United States of America",
-      "views": 1332,
-      "visits": 1012,
+      "views": 1338,
+      "visits": 1018,
       "iso": "US"
     },
     {
       "name": "Singapore",
-      "views": 1263,
-      "visits": 743,
+      "views": 1266,
+      "visits": 746,
       "iso": "SG"
     },
     {
       "name": "United Kingdom",
-      "views": 1964,
-      "visits": 605,
+      "views": 1966,
+      "visits": 607,
       "iso": "GB"
     },
     {
@@ -733,8 +734,8 @@
     },
     {
       "name": "Brazil",
-      "views": 319,
-      "visits": 84,
+      "views": 320,
+      "visits": 85,
       "iso": "BR"
     },
     {
@@ -757,8 +758,8 @@
     },
     {
       "name": "Japan",
-      "views": 54,
-      "visits": 28,
+      "views": 59,
+      "visits": 33,
       "iso": "JP"
     },
     {
@@ -804,6 +805,12 @@
       "iso": "ZA"
     },
     {
+      "name": "Pakistan",
+      "views": 24,
+      "visits": 12,
+      "iso": "PK"
+    },
+    {
       "name": "Viet Nam",
       "views": 14,
       "visits": 12,
@@ -820,12 +827,6 @@
       "views": 11,
       "visits": 11,
       "iso": "MX"
-    },
-    {
-      "name": "Pakistan",
-      "views": 23,
-      "visits": 11,
-      "iso": "PK"
     },
     {
       "name": "Trinidad and Tobago",
@@ -1150,6 +1151,11 @@
       "views": 1,
       "visits": 1,
       "iso": "ET"
+    },
+    {
+      "name": "FR",
+      "views": 1,
+      "visits": 1
     },
     {
       "name": "Guatemala",
@@ -1966,6 +1972,11 @@
       "date": "2026-12-31",
       "views": 28,
       "visits": 23
+    },
+    {
+      "date": "2027-01-01",
+      "views": 28,
+      "visits": 28
     }
   ]
 }
